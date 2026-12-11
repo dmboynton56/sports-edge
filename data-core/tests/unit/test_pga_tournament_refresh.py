@@ -1,4 +1,4 @@
-from datetime import date
+from datetime import date, datetime, timezone
 import json
 from pathlib import Path
 import subprocess
@@ -28,12 +28,19 @@ from src.pga.tournament_registry import (
     infer_phase,
     resolve_active_tournament,
 )
+from scripts import fetch_pga_field as fetch_pga_field_module
+from scripts.fetch_pga_field import (
+    DEFAULT_MIN_FIELD_PLAYERS,
+    require_min_field_players,
+)
 from scripts.refresh_pga_tournament import (
     _field_fetch_command,
     _live_event_unmatched,
     _should_preserve_last_good_output,
     _should_skip_leaderboard,
     ensure_field,
+    inactive_window_skip_message,
+    main as refresh_pga_main,
     published_round_predictions_exist,
     validate_live_midtournament_or_raise,
 )
@@ -134,6 +141,58 @@ def test_live_event_unmatched_detects_registry_drift():
     }
 
     assert _live_event_unmatched(registry, scoreboard) == "John Deere Classic"
+
+
+def _qschool_scoreboard() -> dict:
+    return {
+        "events": [
+            {
+                "name": "PGA Tour Q-School presented by Korn Ferry",
+                "competitions": [
+                    {"status": {"type": {"state": "in", "completed": False}}, "competitors": []}
+                ],
+            }
+        ]
+    }
+
+
+def test_unregistered_espn_event_is_clean_skip():
+    registry = PgaRegistry(season=2026, tournaments=(_tournament("us_open_2026"),))
+    message = inactive_window_skip_message(
+        registry,
+        _qschool_scoreboard(),
+        as_of=date(2026, 12, 10),
+        anchor="2026-12-10",
+    )
+
+    assert message.startswith("WARNING:")
+    assert "no registry match" in message
+    assert "Q-School" in message
+    assert "Skipping refresh" in message
+
+
+def test_unregistered_espn_event_refresh_exits_cleanly(monkeypatch, capsys):
+    registry = PgaRegistry(season=2026, tournaments=(_tournament("us_open_2026"),))
+    monkeypatch.setattr("scripts.refresh_pga_tournament.load_registry", lambda _path: registry)
+    monkeypatch.setattr("scripts.refresh_pga_tournament.fetch_scoreboard", lambda: _qschool_scoreboard())
+    monkeypatch.setattr(
+        "scripts.refresh_pga_tournament._now_utc",
+        lambda: datetime(2026, 12, 10, tzinfo=timezone.utc),
+    )
+    monkeypatch.setattr(sys, "argv", ["refresh_pga_tournament.py", "--dry-run"])
+
+    def _must_not_run(*_args, **_kwargs):
+        raise AssertionError("unregistered ESPN event must not grade or publish")
+
+    monkeypatch.setattr("scripts.refresh_pga_tournament.export_dashboard", _must_not_run)
+    monkeypatch.setattr("scripts.refresh_pga_tournament.run_pretournament_predictions", _must_not_run)
+    monkeypatch.setattr("scripts.refresh_pga_tournament.sync_outputs", _must_not_run)
+
+    refresh_pga_main()
+    out = capsys.readouterr().out
+    assert "WARNING:" in out
+    assert "Q-School" in out
+    assert "Skipping refresh" in out
 
 
 def test_resolve_active_tournament_uses_pre_window_and_priority():
@@ -593,3 +652,92 @@ def test_live_validator_passes_when_sim_ran_fresh(tmp_path):
         sims_ran=True,
         published_for_round=False,
     )
+
+
+def test_twenty_player_invitational_field_is_accepted():
+    assert DEFAULT_MIN_FIELD_PLAYERS == 12
+    require_min_field_players(20)
+    require_min_field_players(12)
+
+
+def test_tiny_or_empty_field_is_rejected():
+    with pytest.raises(SystemExit, match="Expected at least 12 ESPN field players; got 0"):
+        require_min_field_players(0)
+    with pytest.raises(SystemExit, match="Expected at least 12 ESPN field players; got 3"):
+        require_min_field_players(3)
+    with pytest.raises(SystemExit, match="Expected at least 12 ESPN field players; got 11"):
+        require_min_field_players(11)
+
+
+def _field_players(count: int) -> list[dict]:
+    return [
+        {
+            "player_id": str(i),
+            "player": f"Player {i}",
+            "first_name": "Player",
+            "last_name": str(i),
+            "country": None,
+            "country_code": None,
+            "amateur": False,
+            "past_champion": False,
+            "content_url": None,
+        }
+        for i in range(count)
+    ]
+
+
+def test_fetch_pga_field_main_accepts_hero_sized_field(tmp_path, monkeypatch):
+    json_out = tmp_path / "hero_world_challenge_2026_field.json"
+    text_out = tmp_path / "hero_world_challenge_2026_field.txt"
+    monkeypatch.setattr(
+        fetch_pga_field_module,
+        "fetch_field",
+        lambda *_args, **_kwargs: ({"event_name": "Hero World Challenge"}, _field_players(20)),
+    )
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "fetch_pga_field.py",
+            "--event-id",
+            "401850982",
+            "--event-key",
+            "hero_world_challenge_2026",
+            "--json-out",
+            str(json_out),
+            "--text-out",
+            str(text_out),
+        ],
+    )
+
+    fetch_pga_field_module.main()
+    payload = json.loads(json_out.read_text(encoding="utf-8"))
+    assert payload["field_size"] == 20
+    assert len(text_out.read_text(encoding="utf-8").strip().splitlines()) == 20
+
+
+def test_fetch_pga_field_main_rejects_empty_field(tmp_path, monkeypatch):
+    json_out = tmp_path / "broken_field.json"
+    text_out = tmp_path / "broken_field.txt"
+    monkeypatch.setattr(
+        fetch_pga_field_module,
+        "fetch_field",
+        lambda *_args, **_kwargs: ({"event_name": "Broken"}, []),
+    )
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "fetch_pga_field.py",
+            "--event-id",
+            "401850982",
+            "--json-out",
+            str(json_out),
+            "--text-out",
+            str(text_out),
+        ],
+    )
+
+    with pytest.raises(SystemExit, match="Expected at least 12 ESPN field players; got 0"):
+        fetch_pga_field_module.main()
+    assert not json_out.exists()

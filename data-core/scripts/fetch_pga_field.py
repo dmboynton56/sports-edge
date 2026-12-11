@@ -136,6 +136,16 @@ def fetch_field(event_id: str, *, timeout: int = 30) -> tuple[dict[str, Any], li
     return _event_meta(event), players
 
 
+# Invitationals (Hero World Challenge ~20, Sentry, Tour Championship ~30) are
+# real fields. Keep a floor high enough to reject empty/broken scrapes.
+DEFAULT_MIN_FIELD_PLAYERS = 12
+
+
+def require_min_field_players(count: int, min_players: int = DEFAULT_MIN_FIELD_PLAYERS) -> None:
+    if count < min_players:
+        raise SystemExit(f"Expected at least {min_players} ESPN field players; got {count}.")
+
+
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Fetch a PGA tournament field from ESPN.")
     parser.add_argument("--event-id", required=True)
@@ -149,7 +159,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--end-date", default="")
     parser.add_argument("--json-out", type=Path, required=True)
     parser.add_argument("--text-out", type=Path, required=True)
-    parser.add_argument("--min-players", type=int, default=25)
+    parser.add_argument("--min-players", type=int, default=DEFAULT_MIN_FIELD_PLAYERS)
     parser.add_argument("--timeout", type=int, default=30)
     return parser.parse_args()
 
@@ -157,8 +167,7 @@ def parse_args() -> argparse.Namespace:
 def main() -> None:
     args = parse_args()
     meta, players = fetch_field(args.event_id, timeout=args.timeout)
-    if len(players) < args.min_players:
-        raise SystemExit(f"Expected at least {args.min_players} ESPN field players; got {len(players)}.")
+    require_min_field_players(len(players), args.min_players)
 
     payload = {
         "event_key": args.event_key or f"espn_{args.event_id}",
