@@ -286,6 +286,29 @@ def _live_event_unmatched(registry, scoreboard: dict[str, Any] | None, *, as_of:
     return None
 
 
+def inactive_window_skip_message(
+    registry,
+    scoreboard: dict[str, Any] | None,
+    *,
+    as_of: date | None = None,
+    anchor: str | None = None,
+) -> str:
+    """Message for a clean no-op when nothing covered is active.
+
+    Unregistered ESPN events (Q-School, Korn Ferry, etc.) are a warning + skip,
+    not a job failure. Registered-event fail-closed still lives in
+    ``validate_live_midtournament_or_raise``.
+    """
+    unmatched = _live_event_unmatched(registry, scoreboard, as_of=as_of)
+    if unmatched:
+        return (
+            f"WARNING: ESPN has an active PGA event with no registry match: {unmatched}. "
+            "This event is not in the tournament registry (Q-School, Korn Ferry, or other uncovered event). "
+            "Skipping refresh so the last published tournament stays on the board."
+        )
+    return f"No PGA tournament is active for automation window at {anchor}; no-op."
+
+
 def ensure_field(
     tournament: PgaTournament,
     *,
@@ -610,10 +633,14 @@ def main() -> None:
         scoreboard=scoreboard,
     )
     if not tournament:
-        unmatched = _live_event_unmatched(registry, scoreboard, as_of=date.fromisoformat(anchor))
-        if unmatched:
-            raise SystemExit(f"ESPN has an active PGA event with no registry match: {unmatched}")
-        print(f"No PGA tournament is active for automation window at {anchor}; no-op.")
+        print(
+            inactive_window_skip_message(
+                registry,
+                scoreboard,
+                as_of=date.fromisoformat(anchor),
+                anchor=anchor,
+            )
+        )
         return
 
     phase_hint = infer_phase(

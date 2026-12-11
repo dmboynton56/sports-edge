@@ -238,7 +238,7 @@ def fetch_core_event(
     *,
     timeout: int = 30,
     max_workers: int = 8,
-    min_players: int = 25,
+    min_players: int = 12,
 ) -> dict[str, Any]:
     """Fetch and normalize an ESPN Core event into the site event shape.
 
@@ -308,7 +308,7 @@ def fetch_core_leaderboard(
     *,
     timeout: int = 30,
     max_workers: int = 8,
-    min_players: int = 25,
+    min_players: int = 12,
 ) -> tuple[dict[str, Any], dict[str, Any]]:
     """Return ``(normalized_event, parsed_leaderboard)`` from ESPN Core."""
 
@@ -330,7 +330,7 @@ def fetch_leaderboard_event(
     espn_event_id: str | None = None,
     scoreboard: dict[str, Any] | None = None,
     timeout: int = 30,
-    min_players: int = 25,
+    min_players: int = 12,
 ) -> tuple[dict[str, Any] | None, dict[str, Any] | None]:
     """Fetch Site first, then fall back to the Core event endpoint."""
 

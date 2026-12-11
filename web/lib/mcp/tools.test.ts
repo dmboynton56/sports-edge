@@ -350,14 +350,17 @@ describe("MCP tool handlers", () => {
   });
 
   it("get_results last_sunday uses graded rows and does not invent W-L", async () => {
-    const sunday = lastSundayDate(new Date("2026-11-28T18:00:00Z"));
-    expect(sunday).toBe("2026-11-22");
+    expect(lastSundayDate(new Date("2026-11-28T18:00:00Z"))).toBe("2026-11-22");
+    const sunday = lastSundayDate();
+    const priorSundayDate = new Date(`${sunday}T12:00:00Z`);
+    priorSundayDate.setUTCDate(priorSundayDate.getUTCDate() - 7);
+    const priorSunday = priorSundayDate.toISOString().slice(0, 10);
     const rows: GameResultRow[] = [
       {
         league: "NFL",
         season: 2026,
         week: 11,
-        game_date: "2026-11-22",
+        game_date: sunday,
         home_team: "KC",
         away_team: "DEN",
         home_score: 27,
@@ -375,7 +378,7 @@ describe("MCP tool handlers", () => {
         league: "NFL",
         season: 2026,
         week: 11,
-        game_date: "2026-11-22",
+        game_date: sunday,
         home_team: "BUF",
         away_team: "HOU",
         home_score: 24,
@@ -393,7 +396,7 @@ describe("MCP tool handlers", () => {
         league: "NFL",
         season: 2026,
         week: 10,
-        game_date: "2026-11-15",
+        game_date: priorSunday,
         home_team: "DAL",
         away_team: "NYG",
         home_score: 30,
@@ -418,7 +421,7 @@ describe("MCP tool handlers", () => {
     expect(result.window).toBe("last_sunday");
     expect(result.games).toHaveLength(2);
     expect(spread).toMatchObject({ wins: 1, losses: 1, sample: 2 });
-    expect(result.games.every((game) => game.gameDate === "2026-11-22")).toBe(true);
+    expect(result.games.every((game) => game.gameDate === sunday)).toBe(true);
     expect(spread?.wins).not.toBe(16);
   });
 
