@@ -3,73 +3,73 @@
     "ECE exceeds 0.05"
   ],
   "gaps": [],
-  "generated_at": "2026-12-09T00:56:39.397763+00:00",
-  "graded_games": 100,
-  "graded_weeks": 7,
+  "generated_at": "2026-12-16T07:09:15.476225+00:00",
+  "graded_games": 115,
+  "graded_weeks": 8,
   "metrics": {
     "margin": {
-      "avg_actual_margin": 1.52,
-      "avg_predicted_margin": 1.5516380829490237,
-      "home_margin_bias": 0.03163808294902344,
-      "mae": 9.83515213412106,
-      "rmse": 12.47510974636866,
-      "rows": 100
+      "avg_actual_margin": 1.7478260869565216,
+      "avg_predicted_margin": 1.6339896859937668,
+      "home_margin_bias": -0.1138364009627549,
+      "mae": 9.918044421266174,
+      "rmse": 12.601500097144282,
+      "rows": 115
     },
     "probability": {
-      "accuracy": 0.67,
-      "actual_rate": 0.54,
-      "auc": 0.7338969404186796,
-      "avg_probability": 0.5411583209016126,
-      "brier": 0.2088894589638546,
+      "accuracy": 0.6782608695652174,
+      "actual_rate": 0.5391304347826087,
+      "auc": 0.7398052343274497,
+      "avg_probability": 0.5435151553893011,
+      "brier": 0.20710465857052646,
       "calibration": [
         {
-          "actual_rate": 0.3076923076923077,
-          "avg_probability": 0.26603517918220915,
-          "bias": -0.04165712851009856,
+          "actual_rate": 0.2857142857142857,
+          "avg_probability": 0.2652219522664074,
+          "bias": -0.02049233344787832,
           "bucket": "(0.2, 0.3]",
-          "rows": 13
+          "rows": 14
         },
         {
-          "actual_rate": 0.26666666666666666,
-          "avg_probability": 0.34621862210188964,
-          "bias": 0.07955195543522298,
+          "actual_rate": 0.29411764705882354,
+          "avg_probability": 0.3497101816775433,
+          "bias": 0.05559253461871977,
           "bucket": "(0.3, 0.4]",
-          "rows": 15
+          "rows": 17
         },
         {
-          "actual_rate": 0.4666666666666667,
-          "avg_probability": 0.459014789740398,
-          "bias": -0.007651876926268675,
+          "actual_rate": 0.4117647058823529,
+          "avg_probability": 0.4627538230641237,
+          "bias": 0.05098911718177079,
           "bucket": "(0.4, 0.5]",
+          "rows": 17
+        },
+        {
+          "actual_rate": 0.6,
+          "avg_probability": 0.5357428274306292,
+          "bias": -0.0642571725693708,
+          "bucket": "(0.5, 0.6]",
           "rows": 15
         },
         {
-          "actual_rate": 0.5833333333333334,
-          "avg_probability": 0.5370730627124737,
-          "bias": -0.04626027062085969,
-          "bucket": "(0.5, 0.6]",
-          "rows": 12
-        },
-        {
-          "actual_rate": 0.5714285714285714,
-          "avg_probability": 0.6500931612415718,
-          "bias": 0.0786645898130004,
+          "actual_rate": 0.5769230769230769,
+          "avg_probability": 0.6481267342415872,
+          "bias": 0.0712036573185103,
           "bucket": "(0.6, 0.7]",
-          "rows": 21
+          "rows": 26
         },
         {
-          "actual_rate": 0.7894736842105263,
-          "avg_probability": 0.7465227230404402,
-          "bias": -0.04295096117008612,
+          "actual_rate": 0.8,
+          "avg_probability": 0.7454924338851915,
+          "bias": -0.05450756611480856,
           "bucket": "(0.7, 0.8]",
-          "rows": 19
+          "rows": 20
         },
         {
           "actual_rate": 1.0,
-          "avg_probability": 0.847821311006677,
-          "bias": -0.15217868899332299,
+          "avg_probability": 0.8550275630493184,
+          "bias": -0.14497243695068163,
           "bucket": "(0.8, 0.9]",
-          "rows": 4
+          "rows": 5
         },
         {
           "actual_rate": 1.0,
@@ -79,11 +79,11 @@
           "rows": 1
         }
       ],
-      "ece_10": 0.05574639345041449,
-      "home_probability_bias": 0.0011583209016126084,
-      "log_loss": 0.602715013193247,
-      "rows": 100,
-      "sharpness_std": 0.18151573854939942
+      "ece_10": 0.059322812800083315,
+      "home_probability_bias": 0.004384720606692372,
+      "log_loss": 0.5987828198122662,
+      "rows": 115,
+      "sharpness_std": 0.17793475012229948
     }
   },
   "model_version": "nfl-v2-live-20261020",
@@ -95,12 +95,12 @@
   "season": 2026,
   "segments": [
     {
-      "auc": 0.7338969404186796,
-      "brier": 0.2088894589638546,
-      "ece_10": 0.05574639345041449,
-      "home_probability_bias": 0.0011583209016126084,
-      "log_loss": 0.602715013193247,
-      "rows": 100,
+      "auc": 0.7398052343274497,
+      "brier": 0.20710465857052646,
+      "ece_10": 0.059322812800083315,
+      "home_probability_bias": 0.004384720606692372,
+      "log_loss": 0.5987828198122662,
+      "rows": 115,
       "segment": "week_5_plus"
     }
   ],
