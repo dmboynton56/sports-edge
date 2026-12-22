@@ -1,8 +1,8 @@
 # NFL v2 model health — 2026
 
-**Generated:** 2026-12-16T07:09:35.586564+00:00
+**Generated:** 2026-12-22T20:32:55.256727+00:00
 **Model:** `nfl-v2-live-20261020`
-**Graded 2026 games:** 208 (weeks 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14)
+**Graded 2026 games:** 224 (weeks 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15)
 
 This is a model-quality readout, not a betting strategy. Missing books stay model-only; no invented edge or EV.
 
@@ -10,18 +10,18 @@ This is a model-quality readout, not a betting strategy. Missing books stay mode
 
 | Measure | Model | Closing / no-vig book |
 | --- | ---: | ---: |
-| Margin MAE | **9.81** | **9.14** |
-| Margin RMSE | 12.46 | 11.75 |
-| Home-margin bias | 0.75 | 0.50 |
-| Brier | 0.2196 | 0.2101 |
-| Log loss | 0.627 | 0.608 |
-| ECE (10-bin) | 0.066 | 0.028 |
-| Winner W-L | 134-74 (64.4%) | 67.3% favorite hit |
-| ATS vs book, model side, -110 | 100-101-7 (-5.0% ROI) | — |
-| ATS bootstrap 95% ROI | -0.177 to 0.077 | — |
-| ML on model favorite | -4.95u / -2.4% | bootstrap -0.13 to 0.08 |
+| Margin MAE | **9.70** | **9.06** |
+| Margin RMSE | 12.37 | 11.66 |
+| Home-margin bias | 0.71 | 0.47 |
+| Brier | 0.2212 | 0.2139 |
+| Log loss | 0.630 | 0.616 |
+| ECE (10-bin) | 0.056 | 0.034 |
+| Winner W-L | 142-82 (63.4%) | 66.1% favorite hit |
+| ATS vs book, model side, -110 | 110-107-7 (-3.2% ROI) | — |
+| ATS bootstrap 95% ROI | -0.155 to 0.092 | — |
+| ML on model favorite | -9.18u / -4.1% | bootstrap -0.15 to 0.06 |
 
-Totals: NFL v2 does not emit a game total. Book closing-total MAE is 10.65 on 208 games.
+Totals: NFL v2 does not emit a game total. Book closing-total MAE is 10.42 on 224 games.
 
 The book still wins MAE, RMSE, Brier, log loss, and ECE. ATS ROI CIs include zero. Do not read this as a tradable edge.
 
@@ -31,10 +31,10 @@ n=13, model MAE 8.03 / RMSE 8.94 vs book 7.04 / 7.99. Close games (≤3 pts) 1-4
 
 ## Prediction source
 
-- Stored pre-kickoff rows used: **115**
+- Stored pre-kickoff rows used: **131**
 - Artifact reconstructions used: **93**
 - Public `/models/results` winner W-L mentioned: None; model-line ATS mentioned: None
-- ESPN matched finals: 164 of 208 with **0 score disagreements**
+- ESPN matched finals: 176 of 224 with **0 score disagreements**
 
 This environment had no Supabase password, so the live number is the frozen `nfl_v2_live.joblib` reconstruction on leakage-safe pregame features — the same path Daily Refresh uses. Public winner W-L is 51-41 on 92 games, which matches this reconstruction. Public model-line ATS is 39-53 vs reconstructed model-line ~40-52; that one-game gap is rounding of stored `my_spread`, not a second model. Book ATS below uses nflverse closing home spreads (`home_spread = -spread_line`), not the Tuesday Odds API snapshot.
 
@@ -44,12 +44,12 @@ WAS@SF (Mon 2026-10-19) was not final at scoring time and is excluded.
 
 | Bucket | n | Mean p | Actual | Bias |
 | --- | ---: | ---: | ---: | ---: |
-| (0.2, 0.3] | 17 | 0.267 | 0.412 | -0.145 |
+| (0.2, 0.3] | 20 | 0.266 | 0.350 | -0.084 |
 | (0.3, 0.4] | 32 | 0.352 | 0.250 | 0.102 |
-| (0.4, 0.5] | 36 | 0.458 | 0.417 | 0.041 |
-| (0.5, 0.6] | 35 | 0.542 | 0.571 | -0.029 |
-| (0.6, 0.7] | 44 | 0.652 | 0.545 | 0.107 |
-| (0.7, 0.8] | 32 | 0.751 | 0.750 | 0.001 |
+| (0.4, 0.5] | 41 | 0.457 | 0.439 | 0.018 |
+| (0.5, 0.6] | 37 | 0.542 | 0.541 | 0.001 |
+| (0.6, 0.7] | 46 | 0.652 | 0.565 | 0.087 |
+| (0.7, 0.8] | 36 | 0.747 | 0.694 | 0.053 |
 | (0.8, 0.9] | 11 | 0.843 | 0.909 | -0.066 |
 | (0.9, 1.0] | 1 | 0.907 | 1.000 | -0.093 |
 
@@ -77,46 +77,47 @@ WAS@SF (Mon 2026-10-19) was not final at scoring time and is excluded.
 | week_12 | 16 | 0.207 | 0.130 | 8.27 | 0.112 | 8-7-1 | 1.5 |
 | week_13 | 14 | 0.261 | 0.248 | 11.12 | -0.248 | 5-9 | -4.2 |
 | week_14 | 15 | 0.195 | 0.166 | 10.47 | 0.026 | 9-6 | 2.5 |
+| week_15 | 16 | 0.241 | 0.322 | 8.27 | 0.145 | 10-6 | -4.3 |
 
 ### Favorite vs dog
 
 | Segment | n | Brier | ECE | MAE | Home-prob bias | Book ATS | ML units |
 | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
-| model_favorite | 123 | 0.215 | 0.053 | 10.43 | 0.023 | 59-60-4 | -7.5 |
-| model_dog | 85 | 0.226 | 0.084 | 8.91 | 0.027 | 41-41-3 | 2.5 |
-| book_home_favorite | 120 | 0.211 | 0.047 | 10.51 | -0.026 | 58-58-4 | -3.6 |
-| book_home_dog | 88 | 0.231 | 0.133 | 8.86 | 0.094 | 42-43-3 | -1.3 |
+| model_favorite | 131 | 0.221 | 0.052 | 10.28 | 0.039 | 64-63-4 | -11.3 |
+| model_dog | 93 | 0.221 | 0.061 | 8.88 | 0.025 | 46-44-3 | 2.1 |
+| book_home_favorite | 131 | 0.218 | 0.049 | 10.23 | -0.011 | 65-62-4 | -7.9 |
+| book_home_dog | 93 | 0.226 | 0.117 | 8.95 | 0.096 | 45-45-3 | -1.3 |
 
 ### Home vs away (ATS side and win-prob side)
 
 | Segment | n | Brier | ECE | MAE | Home-prob bias | Book ATS | ML units |
 | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
-| ats_bet_home | 112 | 0.214 | 0.113 | 9.41 | 0.093 | 51-56-5 | -2.9 |
-| ats_bet_away | 96 | 0.226 | 0.092 | 10.27 | -0.055 | 49-45-2 | -2.0 |
-| home_win_prob_side | 123 | 0.215 | 0.053 | 10.43 | 0.023 | 59-60-4 | -7.5 |
-| away_win_prob_side | 85 | 0.226 | 0.084 | 8.91 | 0.027 | 41-41-3 | 2.5 |
+| ats_bet_home | 120 | 0.215 | 0.115 | 9.43 | 0.096 | 56-59-5 | -4.1 |
+| ats_bet_away | 104 | 0.228 | 0.076 | 10.01 | -0.039 | 54-48-2 | -5.0 |
+| home_win_prob_side | 131 | 0.221 | 0.052 | 10.28 | 0.039 | 64-63-4 | -11.3 |
+| away_win_prob_side | 93 | 0.221 | 0.061 | 8.88 | 0.025 | 46-44-3 | 2.1 |
 
 ### Confidence (|p−0.5|)
 
 | Segment | n | Brier | ECE | MAE | Home-prob bias | Book ATS | ML units |
 | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
-| confidence_coin | 43 | 0.250 | 0.036 | 8.08 | 0.011 | 26-16-1 | 2.6 |
-| confidence_lean | 28 | 0.240 | 0.034 | 12.45 | -0.001 | 12-15-1 | 1.1 |
-| confidence_moderate | 41 | 0.256 | 0.091 | 11.06 | 0.047 | 17-23-1 | -6.8 |
-| confidence_strong | 63 | 0.233 | 0.178 | 10.28 | 0.095 | 28-32-3 | -6.3 |
-| confidence_heavy | 33 | 0.092 | 0.108 | 7.37 | -0.097 | 17-15-1 | 4.5 |
+| confidence_coin | 47 | 0.251 | 0.012 | 8.41 | -0.012 | 29-17-1 | -1.4 |
+| confidence_lean | 31 | 0.239 | 0.045 | 12.02 | 0.045 | 14-16-1 | 2.1 |
+| confidence_moderate | 42 | 0.253 | 0.080 | 10.85 | 0.037 | 18-23-1 | -6.2 |
+| confidence_strong | 68 | 0.235 | 0.173 | 10.05 | 0.104 | 30-35-3 | -7.4 |
+| confidence_heavy | 36 | 0.104 | 0.092 | 7.40 | -0.055 | 19-16-1 | 3.8 |
 
 ## Diagnosis
 
 The model is **overconfident on favorites** and **home-biased on the margin**, not just unlucky on one slate.
 
-- Home-probability bias: **0.025** (alert >0.03)
-- Home-margin bias: **0.75** points (alert >0.75)
-- ECE: **0.066** vs 0.05 live-rollout alert; book ECE 0.028
-- Unique win probabilities on 92 games: **208** — the production isotonic map is coarse, especially on weekly slates
-- Close games (≤3 pts): 51 games, winner hit 51.0%
+- Home-probability bias: **0.033** (alert >0.03)
+- Home-margin bias: **0.71** points (alert >0.75)
+- ECE: **0.056** vs 0.05 live-rollout alert; book ECE 0.034
+- Unique win probabilities on 92 games: **224** — the production isotonic map is coarse, especially on weekly slates
+- Close games (≤3 pts): 56 games, winner hit 50.0%
 - Leakage audit: ready=True, leakage_rows=0, duplicate_rows=0, feature rows=1965
-- Feature-history lag: mean home 25.9 days. Week 1 using last season's final game is expected (offseason), not a stale PBP ingest. Max lag 253 days is Super Bowl → opening week.
+- Feature-history lag: mean home 24.6 days. Week 1 using last season's final game is expected (offseason), not a stale PBP ingest. Max lag 253 days is Super Bowl → opening week.
 - Prediction timestamps: not available without stored `asof_ts`. Daily Refresh froze this cycle on Tuesday 2026-10-13 and does not reopen the team model mid-week.
 - Feature drift vs 2025 REG: largest absolute shift is travel distance; standardized z-scores are ~0.1. No smoking-gun covariate shift.
 - Injuries / posted QB still excluded. Expected QB is the mode of the last three PBP dropback QBs. That is a known serving limitation, not a leakage bug.
@@ -139,6 +140,7 @@ The model is **overconfident on favorites** and **home-biased on the margin**, n
 | 12 | 11 | 42.9% / 38.9% / 18.3% | 71.4% |
 | 13 | 12 | 42.9% / 38.9% / 18.3% | 71.4% |
 | 14 | 13 | 42.9% / 38.9% / 18.3% | 71.4% |
+| 15 | 14 | 42.9% / 38.9% / 18.3% | 71.4% |
 
 The 3-game window never grows past three observations, so after week 4 it stays ~43% current / ~39% last season / ~18% league average. 5- and 10-game windows add current-season mass as designed. Changing the prior weight would require a retrain; this health check does not ad-hoc retune it.
 
@@ -148,17 +150,17 @@ Expanding-week fits on weeks 1…k−1, scored on week k, pooled OOS once 40 tra
 
 | Method | OOS n | Δ Brier | Δ log loss | Status |
 | --- | ---: | ---: | ---: | --- |
-| temperature | 160 | 0.0041 | 0.0103 | ok |
-| platt | 160 | 0.0079 | 0.0190 | ok |
-| isotonic | 160 | 0.0023 | 0.0652 | ok |
-| market_shrink | 160 | -0.0048 | -0.0110 | ok |
+| temperature | 176 | 0.0037 | 0.0094 | ok |
+| platt | 176 | 0.0067 | 0.0160 | ok |
+| isotonic | 176 | 0.0036 | 0.0670 | ok |
+| market_shrink | 176 | -0.0026 | -0.0064 | ok |
 
 | Method | OOS n | Δ MAE | Δ RMSE |
 | --- | ---: | ---: | ---: |
-| scale | 160 | 0.166 | 0.231 |
-| affine | 160 | 0.125 | 0.262 |
+| scale | 176 | 0.142 | 0.199 |
+| affine | 176 | 0.108 | 0.233 |
 
-**Shipped to live serving: no.** market_shrink improved walk-forward Brier by 0.0048 and log loss by 0.0110.
+**Shipped to live serving: no.** market_shrink improved walk-forward Brier by 0.0026 and log loss by 0.0064.
 
 Temperature, Platt, extra isotonic, and market-shrink all failed the Brier+log-loss gate. Margin scale/affine can trim OOS MAE; that is not enough to ship without a probability win.
 
