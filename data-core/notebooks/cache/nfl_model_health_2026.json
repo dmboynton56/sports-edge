@@ -6,36 +6,36 @@
       ],
       "margin_delta": null,
       "margin_method": "identity",
-      "oos_rows": 176,
+      "oos_rows": 192,
       "probability_delta": {
-        "brier": -0.002572893331873577,
-        "log_loss": -0.006379495782834477
+        "brier": -0.005049503552965462,
+        "log_loss": -0.011302040397676016
       },
       "probability_method": "market_shrink",
-      "reason": "market_shrink improved walk-forward Brier by 0.0026 and log loss by 0.0064.",
+      "reason": "market_shrink improved walk-forward Brier by 0.0050 and log loss by 0.0113.",
       "ship": true
     },
     "margin": [
       {
         "baseline": {
-          "avg_actual_margin": 1.0625,
-          "avg_predicted_margin": 1.6302226885601754,
-          "home_margin_bias": 0.5677226885601756,
-          "mae": 9.297968268465041,
-          "rmse": 11.921433490408031,
-          "rows": 176
+          "avg_actual_margin": 1.1145833333333333,
+          "avg_predicted_margin": 1.4239347172941994,
+          "home_margin_bias": 0.30935138396086587,
+          "mae": 9.264659774716781,
+          "rmse": 11.965761688582928,
+          "rows": 192
         },
         "candidate": {
-          "avg_actual_margin": 1.0625,
-          "avg_predicted_margin": 1.1047971989444656,
-          "home_margin_bias": 0.04229719894446566,
-          "mae": 9.440400718697948,
-          "rmse": 12.120810743151491,
-          "rows": 176
+          "avg_actual_margin": 1.1145833333333333,
+          "avg_predicted_margin": 0.9514145188132895,
+          "home_margin_bias": -0.16316881452004348,
+          "mae": 9.388902594676038,
+          "rmse": 12.152270072589808,
+          "rows": 192
         },
         "delta": {
-          "mae": 0.1424324502329064,
-          "rmse": 0.19937725274346008
+          "mae": 0.12424281995925668,
+          "rmse": 0.18650838400687952
         },
         "folds": [
           {
@@ -222,33 +222,55 @@
               12,
               13,
               14
+            ]
+          },
+          {
+            "test_rows": 16,
+            "test_week": 16,
+            "train_rows": 224,
+            "train_weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
             ]
           }
         ],
         "method": "scale",
-        "oos_rows": 176,
+        "oos_rows": 192,
         "status": "ok"
       },
       {
         "baseline": {
-          "avg_actual_margin": 1.0625,
-          "avg_predicted_margin": 1.6302226885601754,
-          "home_margin_bias": 0.5677226885601756,
-          "mae": 9.297968268465041,
-          "rmse": 11.921433490408031,
-          "rows": 176
+          "avg_actual_margin": 1.1145833333333333,
+          "avg_predicted_margin": 1.4239347172941994,
+          "home_margin_bias": 0.30935138396086587,
+          "mae": 9.264659774716781,
+          "rmse": 11.965761688582928,
+          "rows": 192
         },
         "candidate": {
-          "avg_actual_margin": 1.0625,
-          "avg_predicted_margin": 0.1920638469403472,
-          "home_margin_bias": -0.8704361530596529,
-          "mae": 9.406457702328323,
-          "rmse": 12.154452494435178,
-          "rows": 176
+          "avg_actual_margin": 1.1145833333333333,
+          "avg_predicted_margin": 0.06773497527342127,
+          "home_margin_bias": -1.0468483580599122,
+          "mae": 9.359285107021245,
+          "rmse": 12.191835719015305,
+          "rows": 192
         },
         "delta": {
-          "mae": 0.1084894338632818,
-          "rmse": 0.23301900402714715
+          "mae": 0.09462533230446368,
+          "rmse": 0.22607403043237717
         },
         "folds": [
           {
@@ -435,36 +457,58 @@
               12,
               13,
               14
+            ]
+          },
+          {
+            "test_rows": 16,
+            "test_week": 16,
+            "train_rows": 224,
+            "train_weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
             ]
           }
         ],
         "method": "affine",
-        "oos_rows": 176,
+        "oos_rows": 192,
         "status": "ok"
       }
     ],
-    "market_rows": 224,
+    "market_rows": 240,
     "probability": [
       {
         "baseline": {
-          "auc": 0.7253002712127083,
-          "brier": 0.21448750143183046,
-          "ece_10": 0.05721759601667308,
-          "home_probability_bias": 0.048948425381249716,
-          "log_loss": 0.6159033452433851,
-          "rows": 176
+          "auc": 0.7262072707542052,
+          "brier": 0.21322996777722572,
+          "ece_10": 0.05025703780188499,
+          "home_probability_bias": 0.04267696471941357,
+          "log_loss": 0.6134979593531961,
+          "rows": 192
         },
         "candidate": {
-          "auc": 0.7136768694304533,
-          "brier": 0.21821318114548224,
-          "ece_10": 0.04893701064683963,
-          "home_probability_bias": 0.04381151104042985,
-          "log_loss": 0.6253248855582261,
-          "rows": 176
+          "auc": 0.7156809549647315,
+          "brier": 0.21668420722366047,
+          "ece_10": 0.04053828204241688,
+          "home_probability_bias": 0.038001825838586634,
+          "log_loss": 0.6222260731167736,
+          "rows": 192
         },
         "delta": {
-          "brier": 0.003725679713651786,
-          "log_loss": 0.009421540314840993
+          "brier": 0.003454239446434748,
+          "log_loss": 0.008728113763577516
         },
         "folds": [
           {
@@ -651,33 +695,55 @@
               12,
               13,
               14
+            ]
+          },
+          {
+            "test_rows": 16,
+            "test_week": 16,
+            "train_rows": 224,
+            "train_weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
             ]
           }
         ],
         "method": "temperature",
-        "oos_rows": 176,
+        "oos_rows": 192,
         "status": "ok"
       },
       {
         "baseline": {
-          "auc": 0.7253002712127083,
-          "brier": 0.21448750143183046,
-          "ece_10": 0.05721759601667308,
-          "home_probability_bias": 0.048948425381249716,
-          "log_loss": 0.6159033452433851,
-          "rows": 176
+          "auc": 0.7262072707542052,
+          "brier": 0.21322996777722572,
+          "ece_10": 0.05025703780188499,
+          "home_probability_bias": 0.04267696471941357,
+          "log_loss": 0.6134979593531961,
+          "rows": 192
         },
         "candidate": {
-          "auc": 0.6957251711223039,
-          "brier": 0.2212219775291988,
-          "ece_10": 0.0737639998442002,
-          "home_probability_bias": 0.016033016077691753,
-          "log_loss": 0.6319003562744377,
-          "rows": 176
+          "auc": 0.6996201844818232,
+          "brier": 0.21959728452387117,
+          "ece_10": 0.0575905109758453,
+          "home_probability_bias": 0.009333940308592747,
+          "log_loss": 0.628512120674022,
+          "rows": 192
         },
         "delta": {
-          "brier": 0.006734476097368353,
-          "log_loss": 0.015997011031052666
+          "brier": 0.006367316746645452,
+          "log_loss": 0.015014161320825892
         },
         "folds": [
           {
@@ -864,33 +930,55 @@
               12,
               13,
               14
+            ]
+          },
+          {
+            "test_rows": 16,
+            "test_week": 16,
+            "train_rows": 224,
+            "train_weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
             ]
           }
         ],
         "method": "platt",
-        "oos_rows": 176,
+        "oos_rows": 192,
         "status": "ok"
       },
       {
         "baseline": {
-          "auc": 0.7253002712127083,
-          "brier": 0.21448750143183046,
-          "ece_10": 0.05721759601667308,
-          "home_probability_bias": 0.048948425381249716,
-          "log_loss": 0.6159033452433851,
-          "rows": 176
+          "auc": 0.7262072707542052,
+          "brier": 0.21322996777722572,
+          "ece_10": 0.05025703780188499,
+          "home_probability_bias": 0.04267696471941357,
+          "log_loss": 0.6134979593531961,
+          "rows": 192
         },
         "candidate": {
-          "auc": 0.6786129407206509,
-          "brier": 0.2181163136358543,
-          "ece_10": 0.05427967517240451,
-          "home_probability_bias": 0.011167893633800607,
-          "log_loss": 0.6828859719406455,
-          "rows": 176
+          "auc": 0.6850244167118829,
+          "brier": 0.21625931991319783,
+          "ece_10": 0.05544953067839509,
+          "home_probability_bias": 0.0069048616394953855,
+          "log_loss": 0.673564208499292,
+          "rows": 192
         },
         "delta": {
-          "brier": 0.0036288122040238346,
-          "log_loss": 0.0669826266972604
+          "brier": 0.0030293521359721076,
+          "log_loss": 0.06006624914609593
         },
         "folds": [
           {
@@ -1077,33 +1165,55 @@
               12,
               13,
               14
+            ]
+          },
+          {
+            "test_rows": 16,
+            "test_week": 16,
+            "train_rows": 224,
+            "train_weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
             ]
           }
         ],
         "method": "isotonic",
-        "oos_rows": 176,
+        "oos_rows": 192,
         "status": "ok"
       },
       {
         "baseline": {
-          "auc": 0.7253002712127083,
-          "brier": 0.21448750143183046,
-          "ece_10": 0.05721759601667308,
-          "home_probability_bias": 0.048948425381249716,
-          "log_loss": 0.6159033452433851,
-          "rows": 176
+          "auc": 0.7262072707542052,
+          "brier": 0.21322996777722572,
+          "ece_10": 0.05025703780188499,
+          "home_probability_bias": 0.04267696471941357,
+          "log_loss": 0.6134979593531961,
+          "rows": 192
         },
         "candidate": {
-          "auc": 0.7280123982952345,
-          "brier": 0.21191460809995688,
-          "ece_10": 0.05864306190466346,
-          "home_probability_bias": 0.04421539500428823,
-          "log_loss": 0.6095238494605506,
-          "rows": 176
+          "auc": 0.7382528486163862,
+          "brier": 0.20818046422426026,
+          "ece_10": 0.057864369725116,
+          "home_probability_bias": 0.0405403488314095,
+          "log_loss": 0.60219591895552,
+          "rows": 192
         },
         "delta": {
-          "brier": -0.002572893331873577,
-          "log_loss": -0.006379495782834477
+          "brier": -0.005049503552965462,
+          "log_loss": -0.011302040397676016
         },
         "folds": [
           {
@@ -1291,10 +1401,32 @@
               13,
               14
             ]
+          },
+          {
+            "test_rows": 16,
+            "test_week": 16,
+            "train_rows": 224,
+            "train_weeks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
           }
         ],
         "method": "market_shrink",
-        "oos_rows": 176,
+        "oos_rows": 192,
         "status": "ok"
       }
     ]
@@ -1354,14 +1486,19 @@
       "20261217",
       "20261219",
       "20261220",
-      "20261221"
+      "20261221",
+      "20261224",
+      "20261225",
+      "20261226",
+      "20261227",
+      "20261228"
     ],
     "lookup_errors": [],
-    "matched_finals": 176,
+    "matched_finals": 187,
     "mismatches": []
   },
   "games_csv": "/home/runner/work/sports-edge/sports-edge/data-core/notebooks/cache/nfl_model_health_2026_games.csv",
-  "generated_at": "2026-12-22T20:32:55.256727+00:00",
+  "generated_at": "2026-12-29T21:30:19.475207+00:00",
   "leakage": {
     "duplicate_rows": 0,
     "feature_missingness": {
@@ -1420,217 +1557,209 @@
   },
   "live_2026": {
     "diagnosis": {
-      "actual_home_win_rate": 0.5133928571428571,
-      "ece_10": 0.055613453347511145,
-      "favorite_overconfidence_bins": [
-        {
-          "actual_rate": 0.5652173913043478,
-          "avg_probability": 0.652039539553251,
-          "bias": 0.08682214824890322,
-          "bucket": "(0.6, 0.7]",
-          "rows": 46
-        }
-      ],
+      "actual_home_win_rate": 0.5125,
+      "ece_10": 0.05419671554972148,
+      "favorite_overconfidence_bins": [],
       "flags": {
         "ece_alert": true,
         "home_margin_bias": false,
-        "home_probability_bias": true,
+        "home_probability_bias": false,
         "isotonic_coarseness": false
       },
-      "home_margin_bias": 0.7092662266216612,
-      "home_probability_bias": 0.03326562917891962,
-      "mean_model_confidence": 0.14651883597123558,
-      "mean_predicted_home_win": 0.5466584863217767,
-      "unique_win_probabilities": 224
+      "home_margin_bias": 0.49313294707144817,
+      "home_probability_bias": 0.029293980396272734,
+      "mean_model_confidence": 0.14361379302276758,
+      "mean_predicted_home_win": 0.5417939803962727,
+      "unique_win_probabilities": 240
     },
     "feature_drift": [
       {
-        "abs_mean_delta": 11.131131642908258,
+        "abs_mean_delta": 10.253507688329705,
         "feature": "travel_advantage_km",
-        "live_mean": 479.24822993365916,
-        "live_std": 1404.1580971568776,
+        "live_mean": 478.3706059790806,
+        "live_std": 1414.8645034542149,
         "reference_mean": 468.1170982907509,
-        "reference_z": 0.007921636318599679
+        "reference_z": 0.007297062104971375
       },
       {
-        "abs_mean_delta": 0.24300048307751118,
+        "abs_mean_delta": 0.2597118923297477,
         "feature": "points_against_diff_5",
-        "live_mean": 0.14476291148277026,
-        "live_std": 4.871332244423136,
+        "live_mean": 0.16147432073500673,
+        "live_std": 4.884723928362152,
         "reference_mean": -0.09823757159474092,
-        "reference_z": 0.053987154846203735
+        "reference_z": 0.0576999105887962
       },
       {
-        "abs_mean_delta": 0.21692367579987598,
-        "feature": "points_for_diff_3",
-        "live_mean": 0.11911643645993937,
-        "live_std": 5.042888694425045,
-        "reference_mean": -0.09780723933993661,
-        "reference_z": 0.04373727029240691
-      },
-      {
-        "abs_mean_delta": 0.18041657156133667,
-        "feature": "points_for_diff_10",
-        "live_mean": 0.13051777772546985,
-        "live_std": 4.944926985576911,
-        "reference_mean": -0.04989879383586683,
-        "reference_z": 0.035755074237703265
-      },
-      {
-        "abs_mean_delta": 0.16328938517383662,
+        "abs_mean_delta": 0.2114518548703824,
         "feature": "margin_diff_5",
-        "live_mean": -0.14586907655525216,
-        "live_std": 7.160585221770051,
+        "live_mean": -0.19403154625179794,
+        "live_std": 7.03818946849191,
         "reference_mean": 0.01742030861858445,
-        "reference_z": -0.022234839817144296
+        "reference_z": -0.028793041979279364
       },
       {
-        "abs_mean_delta": 0.13999595465729908,
-        "feature": "margin_diff_10",
-        "live_mean": -0.012038119088563956,
-        "live_std": 6.790131400282042,
-        "reference_mean": -0.15203407374586303,
-        "reference_z": 0.019350949214408535
+        "abs_mean_delta": 0.17916497388698388,
+        "feature": "points_for_diff_3",
+        "live_mean": 0.08135773454704728,
+        "live_std": 4.997110728313384,
+        "reference_mean": -0.09780723933993661,
+        "reference_z": 0.03612416607330752
       },
       {
-        "abs_mean_delta": 0.11284746566233267,
+        "abs_mean_delta": 0.09856077465940011,
         "feature": "points_against_diff_3",
-        "live_mean": 0.22271557252925486,
-        "live_std": 4.915101267066723,
+        "live_mean": 0.2084288815263223,
+        "live_std": 4.9476510821615625,
         "reference_mean": 0.1098681068669222,
-        "reference_z": 0.025167247814352197
+        "reference_z": 0.021981029224439317
       },
       {
-        "abs_mean_delta": 0.10407621013754345,
+        "abs_mean_delta": 0.08060419922758397,
         "feature": "margin_diff_3",
-        "live_mean": -0.10359913606931537,
-        "live_std": 7.216896723549209,
+        "live_mean": -0.12707114697927485,
+        "live_std": 7.189080332764096,
         "reference_mean": -0.20767534620685882,
-        "reference_z": 0.014342680541240573
+        "reference_z": 0.01110801669541879
       },
       {
-        "abs_mean_delta": 0.09663865546218488,
+        "abs_mean_delta": 0.07401960784313726,
         "feature": "rest_diff",
-        "live_mean": 0.08928571428571429,
-        "live_std": 2.8143559635902347,
+        "live_mean": 0.06666666666666667,
+        "live_std": 2.742363133422624,
         "reference_mean": -0.007352941176470588,
-        "reference_z": 0.04194246452041228
+        "reference_z": 0.032125496375417235
       },
       {
-        "abs_mean_delta": 0.07971109790367478,
-        "feature": "points_for_diff_5",
-        "live_mean": -0.0011061650724819097,
-        "live_std": 5.160921929097353,
-        "reference_mean": -0.0808172629761567,
-        "reference_z": 0.015941911601275935
-      },
-      {
-        "abs_mean_delta": 0.040420616904037865,
+        "abs_mean_delta": 0.06006644498499203,
         "feature": "points_against_diff_10",
-        "live_mean": 0.1425558968140341,
-        "live_std": 4.507611530254345,
+        "live_mean": 0.16220172489498827,
+        "live_std": 4.5206128537366945,
         "reference_mean": 0.10213527990999624,
-        "reference_z": 0.009576685556910387
+        "reference_z": 0.01423128839197062
       },
       {
-        "abs_mean_delta": 0.016281512605042014,
+        "abs_mean_delta": 0.04826003745936548,
+        "feature": "points_for_diff_5",
+        "live_mean": -0.032557225516791216,
+        "live_std": 5.123486998385699,
+        "reference_mean": -0.0808172629761567,
+        "reference_z": 0.009651821029754018
+      },
+      {
+        "abs_mean_delta": 0.04579467854328583,
+        "feature": "points_for_diff_10",
+        "live_mean": -0.004104115292580997,
+        "live_std": 4.87884227558771,
+        "reference_mean": -0.04989879383586683,
+        "reference_z": 0.009075619367094966
+      },
+      {
+        "abs_mean_delta": 0.01568627450980392,
         "feature": "games_before_diff",
-        "live_mean": -0.008928571428571428,
-        "live_std": 0.45307551629875975,
+        "live_mean": -0.008333333333333333,
+        "live_std": 0.4377181995556299,
         "reference_mean": 0.007352941176470588,
-        "reference_z": -0.04144103579976671
+        "reference_z": -0.03992598717913008
       },
       {
-        "abs_mean_delta": 0.014443277310924318,
-        "feature": "home_field",
-        "live_mean": 0.9598214285714286,
-        "live_std": 0.19637783435645328,
-        "reference_mean": 0.9742647058823529,
-        "reference_z": -0.09121425111318347
+        "abs_mean_delta": 0.014271766441705996,
+        "feature": "margin_diff_10",
+        "live_mean": -0.16630584018756903,
+        "live_std": 6.730217907573266,
+        "reference_mean": -0.15203407374586303,
+        "reference_z": -0.001972715770890696
       },
       {
-        "abs_mean_delta": 0.009141797441530982,
+        "abs_mean_delta": 0.012746726656682032,
         "feature": "win_diff_5",
-        "live_mean": -0.0038419584913129165,
-        "live_std": 0.2459107236342379,
+        "live_mean": -0.007446887706463965,
+        "live_std": 0.24255344735194273,
         "reference_mean": 0.005299838950218066,
-        "reference_z": -0.035641807925098266
+        "reference_z": -0.049696614487129386
       },
       {
-        "abs_mean_delta": 0.006212027674224493,
-        "feature": "adj_def_epa_diff_5",
-        "live_mean": 0.0029810808234523424,
-        "live_std": 0.08385200226725474,
-        "reference_mean": -0.003230946850772151,
-        "reference_z": 0.0768281923743665
+        "abs_mean_delta": 0.0117647058823529,
+        "feature": "home_field",
+        "live_mean": 0.9625,
+        "live_std": 0.18998355191963334,
+        "reference_mean": 0.9742647058823529,
+        "reference_z": -0.07429815363401127
+      },
+      {
+        "abs_mean_delta": 0.005822450298192431,
+        "feature": "win_diff_3",
+        "live_mean": -0.005322578269608921,
+        "live_std": 0.24450928612924966,
+        "reference_mean": 0.0004998720285835099,
+        "reference_z": -0.0232137069139966
       }
     ],
     "metrics": {
       "book_ats": {
-        "bets": 217,
-        "hit_rate": 0.5069124423963134,
-        "losses": 107,
+        "bets": 231,
+        "hit_rate": 0.5021645021645021,
+        "losses": 115,
         "no_bet": 0,
-        "pushes": 7,
-        "roi": -0.03225806451612903,
-        "units": -6.999999999999999,
-        "wins": 110
+        "pushes": 9,
+        "roi": -0.041322314049586764,
+        "units": -9.545454545454543,
+        "wins": 116
       },
       "book_margin": {
-        "avg_actual_margin": 1.0223214285714286,
-        "avg_predicted_margin": 1.4888392857142858,
-        "home_margin_bias": 0.46651785714285715,
-        "mae": 9.055803571428571,
-        "rmse": 11.660898871870899,
-        "rows": 224
+        "avg_actual_margin": 1.0666666666666667,
+        "avg_predicted_margin": 1.4,
+        "home_margin_bias": 0.3333333333333333,
+        "mae": 8.9625,
+        "rmse": 11.634001891008957,
+        "rows": 240
       },
       "bootstrap": {
         "abs_margin_error": {
-          "lower_95": 8.728754707612763,
-          "mean": 9.699582935080887,
-          "n": 224,
-          "upper_95": 10.686605240467511
+          "lower_95": 8.693615170162987,
+          "mean": 9.646161828974558,
+          "n": 240,
+          "upper_95": 10.610910889292226
         },
         "book_ats_roi": {
-          "lower_95": -0.15503246753246752,
-          "mean": -0.031249999999999997,
-          "n": 224,
-          "upper_95": 0.09173092532467528
+          "lower_95": -0.15493371212121212,
+          "mean": -0.039772727272727265,
+          "n": 240,
+          "upper_95": 0.07613636363636364
         },
         "brier": {
-          "lower_95": 0.2025522997900637,
-          "mean": 0.22115252557537327,
-          "n": 224,
-          "upper_95": 0.2402014703151765
+          "lower_95": 0.20229678104251902,
+          "mean": 0.21970216370878665,
+          "n": 240,
+          "upper_95": 0.2377373154247502
         },
         "moneyline_roi": {
-          "lower_95": -0.14634634373744862,
-          "mean": -0.040970344932261434,
-          "n": 224,
-          "upper_95": 0.061422657577645486
+          "lower_95": -0.14755795736755037,
+          "mean": -0.045564802453574076,
+          "n": 240,
+          "upper_95": 0.05074770687161279
         }
       },
-      "close_game_winner_hit_rate": 0.5,
-      "close_games": 56,
+      "close_game_winner_hit_rate": 0.5084745762711864,
+      "close_games": 59,
       "margin": {
-        "avg_actual_margin": 1.0223214285714286,
-        "avg_predicted_margin": 1.73158765519309,
-        "home_margin_bias": 0.7092662266216612,
-        "mae": 9.699582935080887,
-        "rmse": 12.368580547421816,
-        "rows": 224
+        "avg_actual_margin": 1.0666666666666667,
+        "avg_predicted_margin": 1.5597996137381147,
+        "home_margin_bias": 0.49313294707144817,
+        "mae": 9.646161828974558,
+        "rmse": 12.373552653246419,
+        "rows": 240
       },
       "market_probability": {
-        "accuracy": 0.6607142857142857,
-        "actual_rate": 0.5133928571428571,
-        "auc": 0.7188671719186279,
-        "avg_probability": 0.545871931591553,
-        "brier": 0.21390752905476135,
+        "accuracy": 0.675,
+        "actual_rate": 0.5125,
+        "auc": 0.7287540824126191,
+        "avg_probability": 0.5431386554733242,
+        "brier": 0.21045415764310837,
         "calibration": [
           {
             "actual_rate": 0.0,
-            "avg_probability": 0.09071189114573064,
-            "bias": 0.09071189114573064,
+            "avg_probability": 0.09610983981693363,
+            "bias": 0.09610983981693363,
             "bucket": "(-0.001, 0.1]",
             "rows": 1
           },
@@ -1642,51 +1771,51 @@
             "rows": 5
           },
           {
-            "actual_rate": 0.2222222222222222,
-            "avg_probability": 0.25778418437594364,
-            "bias": 0.03556196215372143,
+            "actual_rate": 0.2,
+            "avg_probability": 0.2563829809065673,
+            "bias": 0.05638298090656729,
             "bucket": "(0.2, 0.3]",
-            "rows": 18
+            "rows": 20
           },
           {
-            "actual_rate": 0.3235294117647059,
-            "avg_probability": 0.3526930944551131,
-            "bias": 0.0291636826904072,
+            "actual_rate": 0.28205128205128205,
+            "avg_probability": 0.35559867573569176,
+            "bias": 0.07354739368440971,
             "bucket": "(0.3, 0.4]",
-            "rows": 34
+            "rows": 39
           },
           {
-            "actual_rate": 0.40625,
-            "avg_probability": 0.4398994551966631,
-            "bias": 0.033649455196663125,
+            "actual_rate": 0.42424242424242425,
+            "avg_probability": 0.44163358367780325,
+            "bias": 0.017391159435379,
             "bucket": "(0.4, 0.5]",
-            "rows": 32
+            "rows": 33
           },
           {
-            "actual_rate": 0.5526315789473685,
-            "avg_probability": 0.5605929544728143,
-            "bias": 0.007961375525445846,
+            "actual_rate": 0.5714285714285714,
+            "avg_probability": 0.5624962916647069,
+            "bias": -0.008932279763864459,
             "bucket": "(0.5, 0.6]",
-            "rows": 38
+            "rows": 42
           },
           {
-            "actual_rate": 0.625,
-            "avg_probability": 0.6428251619612175,
-            "bias": 0.01782516196121753,
+            "actual_rate": 0.6585365853658537,
+            "avg_probability": 0.6435264866876164,
+            "bias": -0.015010098678237327,
             "bucket": "(0.6, 0.7]",
-            "rows": 40
+            "rows": 41
           },
           {
-            "actual_rate": 0.7105263157894737,
-            "avg_probability": 0.7453257588288598,
-            "bias": 0.03479944303938609,
+            "actual_rate": 0.7073170731707317,
+            "avg_probability": 0.7450728741724594,
+            "bias": 0.03775580100172771,
             "bucket": "(0.7, 0.8]",
-            "rows": 38
+            "rows": 41
           },
           {
             "actual_rate": 0.75,
-            "avg_probability": 0.841045147128248,
-            "bias": 0.09104514712824796,
+            "avg_probability": 0.8405209652840906,
+            "bias": 0.0905209652840906,
             "bucket": "(0.8, 0.9]",
             "rows": 16
           },
@@ -1698,32 +1827,32 @@
             "rows": 2
           }
         ],
-        "ece_10": 0.03403994454830763,
-        "home_probability_bias": 0.03247907444869591,
-        "log_loss": 0.6160154651233372,
-        "rows": 224,
-        "sharpness_std": 0.18621687969398631
+        "ece_10": 0.037223917948026285,
+        "home_probability_bias": 0.030638655473324228,
+        "log_loss": 0.6090673276416997,
+        "rows": 240,
+        "sharpness_std": 0.18508826985971705
       },
       "model_line_ats": {
-        "bets": 224,
-        "hit_rate": 0.44642857142857145,
-        "losses": 124,
+        "bets": 240,
+        "hit_rate": 0.45,
+        "losses": 132,
         "pushes": 0,
-        "roi": -0.14772727272727273,
-        "units": -33.09090909090909,
-        "wins": 100
+        "roi": -0.14090909090909096,
+        "units": -33.81818181818183,
+        "wins": 108
       },
       "moneyline": {
-        "bets": 224,
-        "roi": -0.040970344932261434,
-        "units": -9.177357264826561
+        "bets": 240,
+        "roi": -0.045564802453574076,
+        "units": -10.935552588857778
       },
       "probability": {
-        "accuracy": 0.6339285714285714,
-        "actual_rate": 0.5133928571428571,
-        "auc": 0.6960510570402871,
-        "avg_probability": 0.5466584863217767,
-        "brier": 0.22115252557537327,
+        "accuracy": 0.6333333333333333,
+        "actual_rate": 0.5125,
+        "auc": 0.6996039191161142,
+        "avg_probability": 0.5417939803962727,
+        "brier": 0.21970216370878665,
         "calibration": [
           {
             "actual_rate": 0.35,
@@ -1733,39 +1862,39 @@
             "rows": 20
           },
           {
-            "actual_rate": 0.25,
-            "avg_probability": 0.35151386028472437,
-            "bias": 0.10151386028472437,
+            "actual_rate": 0.23684210526315788,
+            "avg_probability": 0.3539305414123319,
+            "bias": 0.117088436149174,
             "bucket": "(0.3, 0.4]",
-            "rows": 32
+            "rows": 38
           },
           {
-            "actual_rate": 0.43902439024390244,
-            "avg_probability": 0.4573064265235564,
-            "bias": 0.018282036279653968,
+            "actual_rate": 0.4666666666666667,
+            "avg_probability": 0.4558806241881865,
+            "bias": -0.010786042478480196,
             "bucket": "(0.4, 0.5]",
+            "rows": 45
+          },
+          {
+            "actual_rate": 0.5365853658536586,
+            "avg_probability": 0.543018252635998,
+            "bias": 0.006432886782339442,
+            "bucket": "(0.5, 0.6]",
             "rows": 41
           },
           {
-            "actual_rate": 0.5405405405405406,
-            "avg_probability": 0.54197851400314,
-            "bias": 0.00143797346259944,
-            "bucket": "(0.5, 0.6]",
-            "rows": 37
-          },
-          {
-            "actual_rate": 0.5652173913043478,
-            "avg_probability": 0.652039539553251,
-            "bias": 0.08682214824890322,
+            "actual_rate": 0.574468085106383,
+            "avg_probability": 0.6513651180940407,
+            "bias": 0.07689703298765771,
             "bucket": "(0.6, 0.7]",
-            "rows": 46
+            "rows": 47
           },
           {
-            "actual_rate": 0.6944444444444444,
-            "avg_probability": 0.7474840663560424,
-            "bias": 0.053039621911597945,
+            "actual_rate": 0.7027027027027027,
+            "avg_probability": 0.7484220008474286,
+            "bias": 0.04571929814472586,
             "bucket": "(0.7, 0.8]",
-            "rows": 36
+            "rows": 37
           },
           {
             "actual_rate": 0.9090909090909091,
@@ -1782,17 +1911,17 @@
             "rows": 1
           }
         ],
-        "ece_10": 0.055613453347511145,
-        "home_probability_bias": 0.03326562917891962,
-        "log_loss": 0.6303569898146618,
-        "rows": 224,
-        "sharpness_std": 0.16858583263166924
+        "ece_10": 0.05419671554972148,
+        "home_probability_bias": 0.029293980396272734,
+        "log_loss": 0.6274691047977589,
+        "rows": 240,
+        "sharpness_std": 0.16675709205767336
       },
-      "rows": 224,
+      "rows": 240,
       "totals": {
         "book": {
-          "mae": 10.419642857142858,
-          "rows": 224
+          "mae": 10.408333333333333,
+          "rows": 240
         },
         "model": null
       },
@@ -1811,12 +1940,13 @@
         12,
         13,
         14,
-        15
+        15,
+        16
       ],
       "winner": {
-        "hit_rate": 0.6339285714285714,
-        "losses": 82,
-        "wins": 142
+        "hit_rate": 0.6333333333333333,
+        "losses": 88,
+        "wins": 152
       }
     },
     "priors": {
@@ -2270,6 +2400,36 @@
             "observed_in_window": 5,
             "window": 5
           }
+        },
+        {
+          "mean_abs_games_before_diff": 0.0,
+          "n": 16,
+          "typical_games_played": 15,
+          "week": 16,
+          "window_10": {
+            "current_season": 0.7142857142857143,
+            "games_played": 15,
+            "last_season": 0.19428571428571428,
+            "league_average": 0.09142857142857141,
+            "observed_in_window": 10,
+            "window": 10
+          },
+          "window_3": {
+            "current_season": 0.42857142857142855,
+            "games_played": 15,
+            "last_season": 0.38857142857142857,
+            "league_average": 0.18285714285714283,
+            "observed_in_window": 3,
+            "window": 3
+          },
+          "window_5": {
+            "current_season": 0.5555555555555556,
+            "games_played": 15,
+            "last_season": 0.3022222222222222,
+            "league_average": 0.1422222222222222,
+            "observed_in_window": 5,
+            "window": 5
+          }
         }
       ],
       "note": "Rolling features use (sum(window) + 4*prior) / (n + 4); prior shrinks last season with n/(n+8)."
@@ -2278,60 +2438,60 @@
       "confidence": [
         {
           "book_ats": {
-            "bets": 46,
-            "hit_rate": 0.6304347826086957,
-            "losses": 17,
+            "bets": 49,
+            "hit_rate": 0.6122448979591837,
+            "losses": 19,
             "no_bet": 0,
             "pushes": 1,
-            "roi": 0.2035573122529644,
-            "units": 9.363636363636362,
-            "wins": 29
+            "roi": 0.1688311688311688,
+            "units": 8.272727272727272,
+            "wins": 30
           },
           "book_margin": {
-            "avg_actual_margin": 1.702127659574468,
-            "avg_predicted_margin": 0.8936170212765957,
-            "home_margin_bias": -0.8085106382978723,
-            "mae": 8.063829787234043,
-            "rmse": 10.94084675240333,
-            "rows": 47
+            "avg_actual_margin": 1.94,
+            "avg_predicted_margin": 0.98,
+            "home_margin_bias": -0.96,
+            "mae": 8.64,
+            "rmse": 11.722201158485552,
+            "rows": 50
           },
           "close_game_winner_hit_rate": 0.6,
           "close_games": 15,
           "margin": {
-            "avg_actual_margin": 1.702127659574468,
-            "avg_predicted_margin": -0.05613443867541738,
-            "home_margin_bias": -1.7582620982498858,
-            "mae": 8.40638074013044,
-            "rmse": 10.836956611703018,
-            "rows": 47
+            "avg_actual_margin": 1.94,
+            "avg_predicted_margin": -0.05160421531618763,
+            "home_margin_bias": -1.991604215316188,
+            "mae": 8.957567512166747,
+            "rmse": 11.74714336454261,
+            "rows": 50
           },
           "market_probability": {
-            "accuracy": 0.5531914893617021,
-            "actual_rate": 0.5106382978723404,
-            "auc": 0.5851449275362318,
-            "avg_probability": 0.5077256783970189,
-            "brier": 0.24381497750725592,
+            "accuracy": 0.56,
+            "actual_rate": 0.5,
+            "auc": 0.5776,
+            "avg_probability": 0.5117749843915139,
+            "brier": 0.2470624189378042,
             "calibration": [
               {
-                "actual_rate": 0.5,
-                "avg_probability": 0.3546434581054146,
-                "bias": -0.1453565418945854,
+                "actual_rate": 0.4444444444444444,
+                "avg_probability": 0.3570842411438065,
+                "bias": -0.08736020330063793,
                 "bucket": "(0.3, 0.4]",
-                "rows": 8
+                "rows": 9
               },
               {
                 "actual_rate": 0.4,
-                "avg_probability": 0.44645699774911585,
-                "bias": 0.046456997749115825,
+                "avg_probability": 0.44886316788436054,
+                "bias": 0.048863167884360514,
                 "bucket": "(0.4, 0.5]",
                 "rows": 15
               },
               {
-                "actual_rate": 0.5333333333333333,
-                "avg_probability": 0.5600349472676699,
-                "bias": 0.026701613934336565,
+                "actual_rate": 0.5625,
+                "avg_probability": 0.5605316820477735,
+                "bias": -0.001968317952226517,
                 "bucket": "(0.5, 0.6]",
-                "rows": 15
+                "rows": 16
               },
               {
                 "actual_rate": 0.5714285714285714,
@@ -2341,66 +2501,399 @@
                 "rows": 7
               },
               {
-                "actual_rate": 1.0,
-                "avg_probability": 0.7232719301362432,
-                "bias": -0.27672806986375675,
+                "actual_rate": 0.6666666666666666,
+                "avg_probability": 0.7305001446531191,
+                "bias": 0.06383347798645245,
                 "bucket": "(0.7, 0.8]",
-                "rows": 2
+                "rows": 3
               }
             ],
-            "ece_10": 0.07012178371123987,
-            "home_probability_bias": -0.0029126194753215096,
-            "log_loss": 0.6800946664650048,
-            "rows": 47,
-            "sharpness_std": 0.10657889561614264
+            "ece_10": 0.043224657579743406,
+            "home_probability_bias": 0.01177498439151392,
+            "log_loss": 0.6878161733775288,
+            "rows": 50,
+            "sharpness_std": 0.10999208064075408
           },
           "model_line_ats": {
-            "bets": 47,
-            "hit_rate": 0.5106382978723404,
-            "losses": 23,
+            "bets": 50,
+            "hit_rate": 0.5,
+            "losses": 25,
             "pushes": 0,
-            "roi": -0.02514506769825922,
-            "units": -1.1818181818181834,
-            "wins": 24
+            "roi": -0.04545454545454547,
+            "units": -2.2727272727272734,
+            "wins": 25
           },
           "moneyline": {
-            "bets": 47,
-            "roi": -0.029961945608830854,
-            "units": -1.4082114436150501
+            "bets": 50,
+            "roi": -0.089164228872301,
+            "units": -4.45821144361505
           },
           "probability": {
-            "accuracy": 0.5106382978723404,
-            "actual_rate": 0.5106382978723404,
-            "auc": 0.4909420289855072,
-            "avg_probability": 0.498307877084618,
-            "brier": 0.25141398566638856,
+            "accuracy": 0.48,
+            "actual_rate": 0.5,
+            "auc": 0.4623999999999999,
+            "avg_probability": 0.4984447457481982,
+            "brier": 0.25242375004262185,
             "calibration": [
               {
-                "actual_rate": 0.5,
-                "avg_probability": 0.47683175461690536,
-                "bias": -0.023168245383094643,
+                "actual_rate": 0.52,
+                "avg_probability": 0.47672040190649767,
+                "bias": -0.04327959809350235,
                 "bucket": "(0.4, 0.5]",
-                "rows": 24
+                "rows": 25
               },
               {
-                "actual_rate": 0.5217391304347826,
-                "avg_probability": 0.5207177440074486,
-                "bias": -0.001021386427333959,
+                "actual_rate": 0.48,
+                "avg_probability": 0.5201690895898987,
+                "bias": 0.04016908958989873,
                 "bucket": "(0.5, 0.6]",
-                "rows": 23
+                "rows": 25
               }
             ],
-            "ece_10": 0.012330420787722337,
-            "home_probability_bias": -0.012330420787722396,
-            "log_loss": 0.695982716887454,
-            "rows": 47,
-            "sharpness_std": 0.026569812732102134
+            "ece_10": 0.04172434384170054,
+            "home_probability_bias": -0.0015552542518018075,
+            "log_loss": 0.6980030548352026,
+            "rows": 50,
+            "sharpness_std": 0.02617346023943016
           },
-          "rows": 47,
+          "rows": 50,
           "segment": "confidence_coin",
           "totals": {
             "book": {
-              "mae": 10.351063829787234,
+              "mae": 10.52,
+              "rows": 50
+            },
+            "model": null
+          },
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "winner": {
+            "hit_rate": 0.48,
+            "losses": 26,
+            "wins": 24
+          }
+        },
+        {
+          "book_ats": {
+            "bets": 34,
+            "hit_rate": 0.4411764705882353,
+            "losses": 19,
+            "no_bet": 0,
+            "pushes": 2,
+            "roi": -0.15775401069518719,
+            "units": -5.363636363636364,
+            "wins": 15
+          },
+          "book_margin": {
+            "avg_actual_margin": -1.2777777777777777,
+            "avg_predicted_margin": -0.125,
+            "home_margin_bias": 1.1527777777777777,
+            "mae": 9.902777777777779,
+            "rmse": 12.534674130409435,
+            "rows": 36
+          },
+          "close_game_winner_hit_rate": 0.6666666666666666,
+          "close_games": 9,
+          "margin": {
+            "avg_actual_margin": -1.2777777777777777,
+            "avg_predicted_margin": -0.1313538399503755,
+            "home_margin_bias": 1.146423937827402,
+            "mae": 10.904774072579473,
+            "rmse": 13.646549523800259,
+            "rows": 36
+          },
+          "market_probability": {
+            "accuracy": 0.6666666666666666,
+            "actual_rate": 0.5,
+            "auc": 0.6712962962962963,
+            "avg_probability": 0.5083889281792303,
+            "brier": 0.2251574507941786,
+            "calibration": [
+              {
+                "actual_rate": 0.0,
+                "avg_probability": 0.2770267076291625,
+                "bias": 0.2770267076291625,
+                "bucket": "(0.2, 0.3]",
+                "rows": 3
+              },
+              {
+                "actual_rate": 0.2857142857142857,
+                "avg_probability": 0.35905021830006234,
+                "bias": 0.07333593258577664,
+                "bucket": "(0.3, 0.4]",
+                "rows": 7
+              },
+              {
+                "actual_rate": 0.5,
+                "avg_probability": 0.42971199299271995,
+                "bias": -0.07028800700728005,
+                "bucket": "(0.4, 0.5]",
+                "rows": 6
+              },
+              {
+                "actual_rate": 0.875,
+                "avg_probability": 0.5725823413788816,
+                "bias": -0.30241765862111836,
+                "bucket": "(0.5, 0.6]",
+                "rows": 8
+              },
+              {
+                "actual_rate": 0.5,
+                "avg_probability": 0.6253446437365837,
+                "bias": 0.12534464373658372,
+                "bucket": "(0.6, 0.7]",
+                "rows": 10
+              },
+              {
+                "actual_rate": 1.0,
+                "avg_probability": 0.7179705215419501,
+                "bias": -0.28202947845804993,
+                "bucket": "(0.7, 0.8]",
+                "rows": 1
+              },
+              {
+                "actual_rate": 0.0,
+                "avg_probability": 0.8272221155692071,
+                "bias": 0.8272221155692071,
+                "bucket": "(0.8, 0.9]",
+                "rows": 1
+              }
+            ],
+            "ece_10": 0.18189441648315677,
+            "home_probability_bias": 0.008388928179230315,
+            "log_loss": 0.6459447944988073,
+            "rows": 36,
+            "sharpness_std": 0.13802079827110403
+          },
+          "model_line_ats": {
+            "bets": 36,
+            "hit_rate": 0.4166666666666667,
+            "losses": 21,
+            "pushes": 0,
+            "roi": -0.20454545454545453,
+            "units": -7.363636363636363,
+            "wins": 15
+          },
+          "moneyline": {
+            "bets": 36,
+            "roi": 0.046325401283531985,
+            "units": 1.6677144462071514
+          },
+          "probability": {
+            "accuracy": 0.6111111111111112,
+            "actual_rate": 0.5,
+            "auc": 0.6296296296296297,
+            "avg_probability": 0.4960038655315113,
+            "brier": 0.23798379412465412,
+            "calibration": [
+              {
+                "actual_rate": 0.4,
+                "avg_probability": 0.4298309020402976,
+                "bias": 0.02983090204029759,
+                "bucket": "(0.4, 0.5]",
+                "rows": 20
+              },
+              {
+                "actual_rate": 0.625,
+                "avg_probability": 0.5787200698955282,
+                "bias": -0.046279930104471845,
+                "bucket": "(0.5, 0.6]",
+                "rows": 16
+              }
+            ],
+            "ece_10": 0.03714158117993059,
+            "home_probability_bias": -0.003996134468488677,
+            "log_loss": 0.6688973233206919,
+            "rows": 36,
+            "sharpness_std": 0.07528024790312568
+          },
+          "rows": 36,
+          "segment": "confidence_lean",
+          "totals": {
+            "book": {
+              "mae": 10.527777777777779,
+              "rows": 36
+            },
+            "model": null
+          },
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "winner": {
+            "hit_rate": 0.6111111111111112,
+            "losses": 14,
+            "wins": 22
+          }
+        },
+        {
+          "book_ats": {
+            "bets": 46,
+            "hit_rate": 0.45652173913043476,
+            "losses": 25,
+            "no_bet": 0,
+            "pushes": 1,
+            "roi": -0.12845849802371542,
+            "units": -5.909090909090909,
+            "wins": 21
+          },
+          "book_margin": {
+            "avg_actual_margin": -0.9148936170212766,
+            "avg_predicted_margin": 0.0,
+            "home_margin_bias": 0.9148936170212766,
+            "mae": 9.638297872340425,
+            "rmse": 12.031872566097453,
+            "rows": 47
+          },
+          "close_game_winner_hit_rate": 0.38461538461538464,
+          "close_games": 13,
+          "margin": {
+            "avg_actual_margin": -0.9148936170212766,
+            "avg_predicted_margin": 0.16672392104738137,
+            "home_margin_bias": 1.0816175380686581,
+            "mae": 10.816460158306098,
+            "rmse": 13.402488875676696,
+            "rows": 47
+          },
+          "market_probability": {
+            "accuracy": 0.6382978723404256,
+            "actual_rate": 0.46808510638297873,
+            "auc": 0.6690909090909091,
+            "avg_probability": 0.5065126107815391,
+            "brier": 0.23102232175904466,
+            "calibration": [
+              {
+                "actual_rate": 0.6666666666666666,
+                "avg_probability": 0.23579664231615924,
+                "bias": -0.43087002435050736,
+                "bucket": "(0.2, 0.3]",
+                "rows": 3
+              },
+              {
+                "actual_rate": 0.18181818181818182,
+                "avg_probability": 0.3559811779163073,
+                "bias": 0.17416299609812547,
+                "bucket": "(0.3, 0.4]",
+                "rows": 11
+              },
+              {
+                "actual_rate": 0.4,
+                "avg_probability": 0.4439051180351809,
+                "bias": 0.04390511803518088,
+                "bucket": "(0.4, 0.5]",
+                "rows": 10
+              },
+              {
+                "actual_rate": 0.2857142857142857,
+                "avg_probability": 0.5400151181813094,
+                "bias": 0.25430083246702373,
+                "bucket": "(0.5, 0.6]",
+                "rows": 7
+              },
+              {
+                "actual_rate": 0.8,
+                "avg_probability": 0.6471765408904151,
+                "bias": -0.15282345910958495,
+                "bucket": "(0.6, 0.7]",
+                "rows": 10
+              },
+              {
+                "actual_rate": 0.8,
+                "avg_probability": 0.7375388953772839,
+                "bias": -0.062461104622716146,
+                "bucket": "(0.7, 0.8]",
+                "rows": 5
+              },
+              {
+                "actual_rate": 0.0,
+                "avg_probability": 0.8042929292929294,
+                "bias": 0.8042929292929294,
+                "bucket": "(0.8, 0.9]",
+                "rows": 1
+              }
+            ],
+            "ece_10": 0.17175304428200505,
+            "home_probability_bias": 0.03842750439856035,
+            "log_loss": 0.6577538584736659,
+            "rows": 47,
+            "sharpness_std": 0.1540020510616945
+          },
+          "model_line_ats": {
+            "bets": 47,
+            "hit_rate": 0.44680851063829785,
+            "losses": 26,
+            "pushes": 0,
+            "roi": -0.14700193423597682,
+            "units": -6.90909090909091,
+            "wins": 21
+          },
+          "moneyline": {
+            "bets": 47,
+            "roi": -0.11429655256750416,
+            "units": -5.371937970672696
+          },
+          "probability": {
+            "accuracy": 0.574468085106383,
+            "actual_rate": 0.46808510638297873,
+            "auc": 0.6,
+            "avg_probability": 0.5048786781599393,
+            "brier": 0.24678332247943455,
+            "calibration": [
+              {
+                "actual_rate": 0.391304347826087,
+                "avg_probability": 0.3763710114788964,
+                "bias": -0.014933336347190573,
+                "bucket": "(0.3, 0.4]",
+                "rows": 23
+              },
+              {
+                "actual_rate": 0.5416666666666666,
+                "avg_probability": 0.6280318587292718,
+                "bias": 0.08636519206260518,
+                "bucket": "(0.6, 0.7]",
+                "rows": 24
+              }
+            ],
+            "ece_10": 0.051409177563572495,
+            "home_probability_bias": 0.03679357177696052,
+            "log_loss": 0.686951190404201,
+            "rows": 47,
+            "sharpness_std": 0.1266234710640577
+          },
+          "rows": 47,
+          "segment": "confidence_moderate",
+          "totals": {
+            "book": {
+              "mae": 9.329787234042554,
               "rows": 47
             },
             "model": null
@@ -2420,385 +2913,55 @@
             12,
             13,
             14,
-            15
+            15,
+            16
           ],
           "winner": {
-            "hit_rate": 0.5106382978723404,
-            "losses": 23,
-            "wins": 24
+            "hit_rate": 0.574468085106383,
+            "losses": 20,
+            "wins": 27
           }
         },
         {
           "book_ats": {
-            "bets": 30,
-            "hit_rate": 0.4666666666666667,
-            "losses": 16,
-            "no_bet": 0,
-            "pushes": 1,
-            "roi": -0.10909090909090909,
-            "units": -3.2727272727272725,
-            "wins": 14
-          },
-          "book_margin": {
-            "avg_actual_margin": -1.935483870967742,
-            "avg_predicted_margin": -0.46774193548387094,
-            "home_margin_bias": 1.467741935483871,
-            "mae": 11.209677419354838,
-            "rmse": 13.478477467381458,
-            "rows": 31
-          },
-          "close_game_winner_hit_rate": 0.7142857142857143,
-          "close_games": 7,
-          "margin": {
-            "avg_actual_margin": -1.935483870967742,
-            "avg_predicted_margin": -0.125206823628371,
-            "home_margin_bias": 1.8102770473393712,
-            "mae": 12.022522246594766,
-            "rmse": 14.578973227898961,
-            "rows": 31
-          },
-          "market_probability": {
-            "accuracy": 0.6129032258064516,
-            "actual_rate": 0.45161290322580644,
-            "auc": 0.615546218487395,
-            "avg_probability": 0.4990770265059169,
-            "brier": 0.23652013978016453,
-            "calibration": [
-              {
-                "actual_rate": 0.0,
-                "avg_probability": 0.2770267076291625,
-                "bias": 0.2770267076291625,
-                "bucket": "(0.2, 0.3]",
-                "rows": 3
-              },
-              {
-                "actual_rate": 0.3333333333333333,
-                "avg_probability": 0.35276411030353255,
-                "bias": 0.019430776970199237,
-                "bucket": "(0.3, 0.4]",
-                "rows": 6
-              },
-              {
-                "actual_rate": 0.5,
-                "avg_probability": 0.42971199299271995,
-                "bias": -0.07028800700728005,
-                "bucket": "(0.4, 0.5]",
-                "rows": 6
-              },
-              {
-                "actual_rate": 0.8333333333333334,
-                "avg_probability": 0.5707364136502917,
-                "bias": -0.26259691968304166,
-                "bucket": "(0.5, 0.6]",
-                "rows": 6
-              },
-              {
-                "actual_rate": 0.375,
-                "avg_probability": 0.6219799950006891,
-                "bias": 0.24697999500068912,
-                "bucket": "(0.6, 0.7]",
-                "rows": 8
-              },
-              {
-                "actual_rate": 1.0,
-                "avg_probability": 0.7179705215419501,
-                "bias": -0.28202947845804993,
-                "bucket": "(0.7, 0.8]",
-                "rows": 1
-              },
-              {
-                "actual_rate": 0.0,
-                "avg_probability": 0.8272221155692071,
-                "bias": 0.8272221155692071,
-                "bucket": "(0.8, 0.9]",
-                "rows": 1
-              }
-            ],
-            "ece_10": 0.19451825480268978,
-            "home_probability_bias": 0.04746412328011046,
-            "log_loss": 0.669590036527776,
-            "rows": 31,
-            "sharpness_std": 0.1422938771235146
-          },
-          "model_line_ats": {
-            "bets": 31,
-            "hit_rate": 0.3870967741935484,
-            "losses": 19,
-            "pushes": 0,
-            "roi": -0.2609970674486804,
-            "units": -8.090909090909092,
-            "wins": 12
-          },
-          "moneyline": {
-            "bets": 31,
-            "roi": 0.06693341503539589,
-            "units": 2.0749358660972725
-          },
-          "probability": {
-            "accuracy": 0.6129032258064516,
-            "actual_rate": 0.45161290322580644,
-            "auc": 0.6218487394957983,
-            "avg_probability": 0.49620317040661116,
-            "brier": 0.23870909372727078,
-            "calibration": [
-              {
-                "actual_rate": 0.35294117647058826,
-                "avg_probability": 0.4297412574505933,
-                "bias": 0.07680008098000501,
-                "bucket": "(0.4, 0.5]",
-                "rows": 17
-              },
-              {
-                "actual_rate": 0.5714285714285714,
-                "avg_probability": 0.5769069218532044,
-                "bias": 0.005478350424632961,
-                "bucket": "(0.5, 0.6]",
-                "rows": 14
-              }
-            ],
-            "ece_10": 0.04459026718080468,
-            "home_probability_bias": 0.04459026718080472,
-            "log_loss": 0.6703919855693483,
-            "rows": 31,
-            "sharpness_std": 0.07465739975163829
-          },
-          "rows": 31,
-          "segment": "confidence_lean",
-          "totals": {
-            "book": {
-              "mae": 10.693548387096774,
-              "rows": 31
-            },
-            "model": null
-          },
-          "weeks": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            7,
-            8,
-            9,
-            10,
-            11,
-            12,
-            13,
-            14,
-            15
-          ],
-          "winner": {
-            "hit_rate": 0.6129032258064516,
-            "losses": 12,
-            "wins": 19
-          }
-        },
-        {
-          "book_ats": {
-            "bets": 41,
-            "hit_rate": 0.43902439024390244,
-            "losses": 23,
-            "no_bet": 0,
-            "pushes": 1,
-            "roi": -0.16186252771618626,
-            "units": -6.636363636363637,
-            "wins": 18
-          },
-          "book_margin": {
-            "avg_actual_margin": -1.2857142857142858,
-            "avg_predicted_margin": 0.13095238095238096,
-            "home_margin_bias": 1.4166666666666667,
-            "mae": 9.607142857142858,
-            "rmse": 12.077379485554607,
-            "rows": 42
-          },
-          "close_game_winner_hit_rate": 0.3333333333333333,
-          "close_games": 12,
-          "margin": {
-            "avg_actual_margin": -1.2857142857142858,
-            "avg_predicted_margin": 0.4442970772206061,
-            "home_margin_bias": 1.7300113629348919,
-            "mae": 10.84750259083785,
-            "rmse": 13.462859852477084,
-            "rows": 42
-          },
-          "market_probability": {
-            "accuracy": 0.6190476190476191,
-            "actual_rate": 0.47619047619047616,
-            "auc": 0.6318181818181818,
-            "avg_probability": 0.5121408334544794,
-            "brier": 0.24104534244823386,
-            "calibration": [
-              {
-                "actual_rate": 0.6666666666666666,
-                "avg_probability": 0.23579664231615924,
-                "bias": -0.43087002435050736,
-                "bucket": "(0.2, 0.3]",
-                "rows": 3
-              },
-              {
-                "actual_rate": 0.25,
-                "avg_probability": 0.3515483983239288,
-                "bias": 0.10154839832392881,
-                "bucket": "(0.3, 0.4]",
-                "rows": 8
-              },
-              {
-                "actual_rate": 0.3333333333333333,
-                "avg_probability": 0.44200200414513263,
-                "bias": 0.10866867081179932,
-                "bucket": "(0.4, 0.5]",
-                "rows": 9
-              },
-              {
-                "actual_rate": 0.3333333333333333,
-                "avg_probability": 0.5303361333661749,
-                "bias": 0.1970028000328416,
-                "bucket": "(0.5, 0.6]",
-                "rows": 6
-              },
-              {
-                "actual_rate": 0.7272727272727273,
-                "avg_probability": 0.6434356736837188,
-                "bias": -0.0838370535890085,
-                "bucket": "(0.6, 0.7]",
-                "rows": 11
-              },
-              {
-                "actual_rate": 0.75,
-                "avg_probability": 0.7370044285577859,
-                "bias": -0.012995571442214082,
-                "bucket": "(0.7, 0.8]",
-                "rows": 4
-              },
-              {
-                "actual_rate": 0.0,
-                "avg_probability": 0.8042929292929294,
-                "bias": 0.8042929292929294,
-                "bucket": "(0.8, 0.9]",
-                "rows": 1
-              }
-            ],
-            "ece_10": 0.14389321194493032,
-            "home_probability_bias": 0.0359503572640032,
-            "log_loss": 0.6791789867312973,
-            "rows": 42,
-            "sharpness_std": 0.15419476208020103
-          },
-          "model_line_ats": {
-            "bets": 42,
-            "hit_rate": 0.42857142857142855,
-            "losses": 24,
-            "pushes": 0,
-            "roi": -0.18181818181818182,
-            "units": -7.636363636363637,
-            "wins": 18
-          },
-          "moneyline": {
-            "bets": 42,
-            "roi": -0.1478340324442571,
-            "units": -6.209029362658798
-          },
-          "probability": {
-            "accuracy": 0.5476190476190477,
-            "actual_rate": 0.47619047619047616,
-            "auc": 0.5772727272727272,
-            "avg_probability": 0.5131451404772289,
-            "brier": 0.25322671254450513,
-            "calibration": [
-              {
-                "actual_rate": 0.42105263157894735,
-                "avg_probability": 0.3736670011321823,
-                "bias": -0.047385630446765026,
-                "bucket": "(0.3, 0.4]",
-                "rows": 19
-              },
-              {
-                "actual_rate": 0.5217391304347826,
-                "avg_probability": 0.6283662121100936,
-                "bias": 0.10662708167531099,
-                "bucket": "(0.6, 0.7]",
-                "rows": 23
-              }
-            ],
-            "ece_10": 0.07982737754811163,
-            "home_probability_bias": 0.03695466428675276,
-            "log_loss": 0.7001003781593935,
-            "rows": 42,
-            "sharpness_std": 0.12759268992104586
-          },
-          "rows": 42,
-          "segment": "confidence_moderate",
-          "totals": {
-            "book": {
-              "mae": 9.547619047619047,
-              "rows": 42
-            },
-            "model": null
-          },
-          "weeks": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11,
-            12,
-            13,
-            14,
-            15
-          ],
-          "winner": {
-            "hit_rate": 0.5476190476190477,
-            "losses": 19,
-            "wins": 23
-          }
-        },
-        {
-          "book_ats": {
-            "bets": 65,
-            "hit_rate": 0.46153846153846156,
-            "losses": 35,
+            "bets": 67,
+            "hit_rate": 0.4626865671641791,
+            "losses": 36,
             "no_bet": 0,
             "pushes": 3,
-            "roi": -0.11888111888111887,
-            "units": -7.727272727272727,
-            "wins": 30
+            "roi": -0.11668928086838533,
+            "units": -7.8181818181818175,
+            "wins": 31
           },
           "book_margin": {
-            "avg_actual_margin": -0.5147058823529411,
-            "avg_predicted_margin": 1.3676470588235294,
-            "home_margin_bias": 1.8823529411764706,
-            "mae": 9.176470588235293,
-            "rmse": 11.916683806377362,
-            "rows": 68
+            "avg_actual_margin": -0.8142857142857143,
+            "avg_predicted_margin": 1.1,
+            "home_margin_bias": 1.9142857142857144,
+            "mae": 9.071428571428571,
+            "rmse": 11.792854979665805,
+            "rows": 70
           },
           "close_game_winner_hit_rate": 0.45,
           "close_games": 20,
           "margin": {
-            "avg_actual_margin": -0.5147058823529411,
-            "avg_predicted_margin": 1.5637595684341092,
-            "home_margin_bias": 2.07846545078705,
-            "mae": 10.04503254806362,
-            "rmse": 12.678113833917102,
-            "rows": 68
+            "avg_actual_margin": -0.8142857142857143,
+            "avg_predicted_margin": 1.3446309265919023,
+            "home_margin_bias": 2.1589166408776164,
+            "mae": 9.952890974492215,
+            "rmse": 12.57598914309564,
+            "rows": 70
           },
           "market_probability": {
-            "accuracy": 0.6617647058823529,
-            "actual_rate": 0.4411764705882353,
-            "auc": 0.7013157894736842,
-            "avg_probability": 0.545488978441582,
-            "brier": 0.2222779342006602,
+            "accuracy": 0.6714285714285714,
+            "actual_rate": 0.42857142857142855,
+            "auc": 0.7154166666666666,
+            "avg_probability": 0.5370383744418061,
+            "brier": 0.21762107908316175,
             "calibration": [
               {
                 "actual_rate": 0.0,
-                "avg_probability": 0.09071189114573064,
-                "bias": 0.09071189114573064,
+                "avg_probability": 0.09610983981693363,
+                "bias": 0.09610983981693363,
                 "bucket": "(-0.001, 0.1]",
                 "rows": 1
               },
@@ -2810,11 +2973,11 @@
                 "rows": 2
               },
               {
-                "actual_rate": 0.2222222222222222,
-                "avg_probability": 0.2574921752966991,
-                "bias": 0.03526995307447689,
+                "actual_rate": 0.18181818181818182,
+                "avg_probability": 0.2549976251849684,
+                "bias": 0.07317944336678656,
                 "bucket": "(0.2, 0.3]",
-                "rows": 9
+                "rows": 11
               },
               {
                 "actual_rate": 0.25,
@@ -2846,8 +3009,8 @@
               },
               {
                 "actual_rate": 0.5555555555555556,
-                "avg_probability": 0.7392563960482131,
-                "bias": 0.18370084049265756,
+                "avg_probability": 0.7396171420961741,
+                "bias": 0.18406158654061855,
                 "bucket": "(0.7, 0.8]",
                 "rows": 18
               },
@@ -2859,32 +3022,32 @@
                 "rows": 4
               }
             ],
-            "ece_10": 0.10718287698778971,
-            "home_probability_bias": 0.10431250785334667,
-            "log_loss": 0.6366570158630519,
-            "rows": 68,
-            "sharpness_std": 0.20636989170130177
+            "ece_10": 0.11125530445812226,
+            "home_probability_bias": 0.10846694587037758,
+            "log_loss": 0.6264353760125213,
+            "rows": 70,
+            "sharpness_std": 0.20951738096415204
           },
           "model_line_ats": {
-            "bets": 68,
-            "hit_rate": 0.4117647058823529,
-            "losses": 40,
+            "bets": 70,
+            "hit_rate": 0.4142857142857143,
+            "losses": 41,
             "pushes": 0,
-            "roi": -0.21390374331550804,
-            "units": -14.545454545454547,
-            "wins": 28
+            "roi": -0.2090909090909091,
+            "units": -14.636363636363637,
+            "wins": 29
           },
           "moneyline": {
-            "bets": 68,
-            "roi": -0.10905557957539101,
-            "units": -7.4157794111265884
+            "bets": 70,
+            "roi": -0.09821519536101546,
+            "units": -6.875063675271082
           },
           "probability": {
-            "accuracy": 0.6470588235294118,
-            "actual_rate": 0.4411764705882353,
-            "auc": 0.6254385964912281,
-            "avg_probability": 0.5451193198729944,
-            "brier": 0.2346919321959874,
+            "accuracy": 0.6571428571428571,
+            "actual_rate": 0.42857142857142855,
+            "auc": 0.6341666666666668,
+            "avg_probability": 0.5387452936202557,
+            "brier": 0.23095005198673846,
             "calibration": [
               {
                 "actual_rate": 0.46153846153846156,
@@ -2895,10 +3058,10 @@
               },
               {
                 "actual_rate": 0.0,
-                "avg_probability": 0.3191361928922859,
-                "bias": 0.3191361928922859,
+                "avg_probability": 0.3195218206435996,
+                "bias": 0.3195218206435996,
                 "bucket": "(0.3, 0.4]",
-                "rows": 13
+                "rows": 15
               },
               {
                 "actual_rate": 0.6086956521739131,
@@ -2915,18 +3078,18 @@
                 "rows": 19
               }
             ],
-            "ece_10": 0.1729647256613532,
-            "home_probability_bias": 0.10394284928475916,
-            "log_loss": 0.6642610835624781,
-            "rows": 68,
-            "sharpness_std": 0.19448155383810256
+            "ece_10": 0.17722368781466136,
+            "home_probability_bias": 0.11017386504882715,
+            "log_loss": 0.6563872185550228,
+            "rows": 70,
+            "sharpness_std": 0.19525484791009554
           },
-          "rows": 68,
+          "rows": 70,
           "segment": "confidence_strong",
           "totals": {
             "book": {
-              "mae": 11.382352941176471,
-              "rows": 68
+              "mae": 11.285714285714286,
+              "rows": 70
             },
             "model": null
           },
@@ -2945,12 +3108,13 @@
             12,
             13,
             14,
-            15
+            15,
+            16
           ],
           "winner": {
-            "hit_rate": 0.6470588235294118,
+            "hit_rate": 0.6571428571428571,
             "losses": 24,
-            "wins": 44
+            "wins": 46
           }
         },
         {
@@ -2959,35 +3123,35 @@
             "hit_rate": 0.5428571428571428,
             "losses": 16,
             "no_bet": 0,
-            "pushes": 1,
+            "pushes": 2,
             "roi": 0.03636363636363637,
             "units": 1.272727272727273,
             "wins": 19
           },
           "book_margin": {
-            "avg_actual_margin": 8.277777777777779,
-            "avg_predicted_margin": 5.763888888888889,
-            "home_margin_bias": -2.513888888888889,
-            "mae": 7.625,
-            "rmse": 9.744300328340096,
-            "rows": 36
+            "avg_actual_margin": 8.243243243243244,
+            "avg_predicted_margin": 5.797297297297297,
+            "home_margin_bias": -2.445945945945946,
+            "mae": 7.418918918918919,
+            "rmse": 9.611718635870233,
+            "rows": 37
           },
           "close_game_winner_hit_rate": 0.5,
           "close_games": 2,
           "margin": {
-            "avg_actual_margin": 8.277777777777779,
-            "avg_predicted_margin": 7.483312139352538,
-            "home_margin_bias": -0.7944656384252398,
-            "mae": 7.395865859556518,
-            "rmse": 10.0234796246711,
-            "rows": 36
+            "avg_actual_margin": 8.243243243243244,
+            "avg_predicted_margin": 7.559477490554334,
+            "home_margin_bias": -0.6837657526889089,
+            "mae": 7.285205434536585,
+            "rmse": 9.901985355434112,
+            "rows": 37
           },
           "market_probability": {
-            "accuracy": 0.8888888888888888,
-            "actual_rate": 0.75,
-            "auc": 0.860082304526749,
-            "avg_probability": 0.6760459008624689,
-            "brier": 0.10791817566026925,
+            "accuracy": 0.8918918918918919,
+            "actual_rate": 0.7567567567567568,
+            "auc": 0.8571428571428572,
+            "avg_probability": 0.677398588159759,
+            "brier": 0.10699145946943106,
             "calibration": [
               {
                 "actual_rate": 0.0,
@@ -3025,16 +3189,16 @@
                 "rows": 2
               },
               {
-                "actual_rate": 0.8461538461538461,
-                "avg_probability": 0.7617870469679426,
-                "bias": -0.08436679918590351,
+                "actual_rate": 0.8571428571428571,
+                "avg_probability": 0.7598367036394267,
+                "bias": -0.09730615350343041,
                 "bucket": "(0.7, 0.8]",
-                "rows": 13
+                "rows": 14
               },
               {
                 "actual_rate": 0.9,
-                "avg_probability": 0.8487648546092726,
-                "bias": -0.05123514539072738,
+                "avg_probability": 0.8479261636586208,
+                "bias": -0.05207383634137919,
                 "bucket": "(0.8, 0.9]",
                 "rows": 10
               },
@@ -3046,32 +3210,32 @@
                 "rows": 2
               }
             ],
-            "ece_10": 0.14477258682005886,
-            "home_probability_bias": -0.07395409913753115,
-            "log_loss": 0.3735424780558115,
-            "rows": 36,
-            "sharpness_std": 0.2307790596581886
+            "ece_10": 0.1482626430989167,
+            "home_probability_bias": -0.07935816859699785,
+            "log_loss": 0.3720656674063685,
+            "rows": 37,
+            "sharpness_std": 0.22770097927365474
           },
           "model_line_ats": {
-            "bets": 36,
-            "hit_rate": 0.5,
-            "losses": 18,
+            "bets": 37,
+            "hit_rate": 0.4864864864864865,
+            "losses": 19,
             "pushes": 0,
-            "roi": -0.04545454545454546,
-            "units": -1.6363636363636367,
+            "roi": -0.07125307125307126,
+            "units": -2.6363636363636367,
             "wins": 18
           },
           "moneyline": {
-            "bets": 36,
-            "roi": 0.10502019684657239,
-            "units": 3.780727086476606
+            "bets": 37,
+            "roi": 0.11086340687821356,
+            "units": 4.101946054493902
           },
           "probability": {
-            "accuracy": 0.8888888888888888,
-            "actual_rate": 0.75,
-            "auc": 0.8930041152263375,
-            "avg_probability": 0.6952367438635765,
-            "brier": 0.10353203280059997,
+            "accuracy": 0.8918918918918919,
+            "actual_rate": 0.7567567567567568,
+            "auc": 0.8928571428571429,
+            "avg_probability": 0.6975867681520564,
+            "brier": 0.10201609199689306,
             "calibration": [
               {
                 "actual_rate": 0.14285714285714285,
@@ -3081,11 +3245,11 @@
                 "rows": 7
               },
               {
-                "actual_rate": 0.8823529411764706,
-                "avg_probability": 0.7755726640686358,
-                "bias": -0.10678027710783478,
+                "actual_rate": 0.8888888888888888,
+                "avg_probability": 0.7759401628724523,
+                "bias": -0.11294872601643657,
                 "bucket": "(0.7, 0.8]",
-                "rows": 17
+                "rows": 18
               },
               {
                 "actual_rate": 0.9090909090909091,
@@ -3102,18 +3266,18 @@
                 "rows": 1
               }
             ],
-            "ece_10": 0.09167312388574617,
-            "home_probability_bias": -0.05476325613642352,
-            "log_loss": 0.36479602519947457,
-            "rows": 36,
-            "sharpness_std": 0.22814530939849784
+            "ece_10": 0.09508229236079807,
+            "home_probability_bias": -0.05916998860470035,
+            "log_loss": 0.36157614925156845,
+            "rows": 37,
+            "sharpness_std": 0.2254824426122133
           },
-          "rows": 36,
+          "rows": 37,
           "segment": "confidence_heavy",
           "totals": {
             "book": {
-              "mae": 9.472222222222221,
-              "rows": 36
+              "mae": 9.85135135135135,
+              "rows": 37
             },
             "model": null
           },
@@ -3132,91 +3296,92 @@
             12,
             13,
             14,
-            15
+            15,
+            16
           ],
           "winner": {
-            "hit_rate": 0.8888888888888888,
+            "hit_rate": 0.8918918918918919,
             "losses": 4,
-            "wins": 32
+            "wins": 33
           }
         }
       ],
       "favorite": [
         {
           "book_ats": {
-            "bets": 127,
-            "hit_rate": 0.5039370078740157,
-            "losses": 63,
+            "bets": 132,
+            "hit_rate": 0.5,
+            "losses": 66,
             "no_bet": 0,
-            "pushes": 4,
-            "roi": -0.03793843951324266,
-            "units": -4.818181818181818,
-            "wins": 64
+            "pushes": 5,
+            "roi": -0.045454545454545456,
+            "units": -6.0,
+            "wins": 66
           },
           "book_margin": {
-            "avg_actual_margin": 4.641221374045801,
-            "avg_predicted_margin": 5.137404580152672,
-            "home_margin_bias": 0.4961832061068702,
-            "mae": 9.755725190839694,
-            "rmse": 12.428267460151824,
-            "rows": 131
+            "avg_actual_margin": 4.613138686131387,
+            "avg_predicted_margin": 5.098540145985401,
+            "home_margin_bias": 0.4854014598540146,
+            "mae": 9.653284671532846,
+            "rmse": 12.329198030999066,
+            "rows": 137
           },
-          "close_game_winner_hit_rate": 0.4838709677419355,
-          "close_games": 31,
+          "close_game_winner_hit_rate": 0.5,
+          "close_games": 32,
           "margin": {
-            "avg_actual_margin": 4.641221374045801,
-            "avg_predicted_margin": 5.904975759845114,
-            "home_margin_bias": 1.2637543857993137,
-            "mae": 10.281492572796171,
-            "rmse": 13.000012543146264,
-            "rows": 131
+            "avg_actual_margin": 4.613138686131387,
+            "avg_predicted_margin": 5.802409958553621,
+            "home_margin_bias": 1.1892712724222352,
+            "mae": 10.17245903511982,
+            "rmse": 12.891588829757248,
+            "rows": 137
           },
           "market_probability": {
-            "accuracy": 0.6412213740458015,
-            "actual_rate": 0.6259541984732825,
-            "auc": 0.6625186660029866,
-            "avg_probability": 0.6544895636551836,
-            "brier": 0.21559667411110256,
+            "accuracy": 0.6496350364963503,
+            "actual_rate": 0.6277372262773723,
+            "auc": 0.6632466940264478,
+            "avg_probability": 0.6542824801703325,
+            "brier": 0.21398705971875817,
             "calibration": [
               {
-                "actual_rate": 0.4,
-                "avg_probability": 0.3420712240314101,
-                "bias": -0.05792877596858992,
+                "actual_rate": 0.3333333333333333,
+                "avg_probability": 0.34765665229192316,
+                "bias": 0.014323318958589848,
                 "bucket": "(0.3, 0.4]",
-                "rows": 5
+                "rows": 6
               },
               {
                 "actual_rate": 0.42857142857142855,
-                "avg_probability": 0.44694062386815825,
-                "bias": 0.0183691952967297,
+                "avg_probability": 0.44951866329877754,
+                "bias": 0.020947234727348996,
                 "bucket": "(0.4, 0.5]",
                 "rows": 14
               },
               {
-                "actual_rate": 0.5,
-                "avg_probability": 0.5613827406845683,
-                "bias": 0.06138274068456828,
+                "actual_rate": 0.48,
+                "avg_probability": 0.5628509921400702,
+                "bias": 0.08285099214007019,
                 "bucket": "(0.5, 0.6]",
-                "rows": 24
+                "rows": 25
               },
               {
-                "actual_rate": 0.6666666666666666,
-                "avg_probability": 0.6487770882532944,
-                "bias": -0.017889578413372242,
+                "actual_rate": 0.7058823529411765,
+                "avg_probability": 0.6494477467088906,
+                "bias": -0.05643460623228591,
                 "bucket": "(0.6, 0.7]",
-                "rows": 33
+                "rows": 34
               },
               {
-                "actual_rate": 0.7027027027027027,
-                "avg_probability": 0.7461046862928105,
-                "bias": 0.04340198359010772,
+                "actual_rate": 0.7,
+                "avg_probability": 0.7457870599602037,
+                "bias": 0.04578705996020371,
                 "bucket": "(0.7, 0.8]",
-                "rows": 37
+                "rows": 40
               },
               {
                 "actual_rate": 0.75,
-                "avg_probability": 0.841045147128248,
-                "bias": 0.09104514712824796,
+                "avg_probability": 0.8405209652840906,
+                "bias": 0.0905209652840906,
                 "bucket": "(0.8, 0.9]",
                 "rows": 16
               },
@@ -3228,53 +3393,53 @@
                 "rows": 2
               }
             ],
-            "ece_10": 0.04834679547940549,
-            "home_probability_bias": 0.02853536518190114,
-            "log_loss": 0.620122841157391,
-            "rows": 131,
-            "sharpness_std": 0.135499460432911
+            "ece_10": 0.06012675428524261,
+            "home_probability_bias": 0.026545253892960252,
+            "log_loss": 0.6170621080131317,
+            "rows": 137,
+            "sharpness_std": 0.13474955942628497
           },
           "model_line_ats": {
-            "bets": 131,
-            "hit_rate": 0.42748091603053434,
-            "losses": 75,
+            "bets": 137,
+            "hit_rate": 0.4233576642335766,
+            "losses": 79,
             "pushes": 0,
-            "roi": -0.1839000693962526,
-            "units": -24.090909090909093,
-            "wins": 56
+            "roi": -0.19177173191771732,
+            "units": -26.272727272727273,
+            "wins": 58
           },
           "moneyline": {
-            "bets": 131,
-            "roi": -0.08613623827510412,
-            "units": -11.28384721403864
+            "bets": 137,
+            "roi": -0.08594862039902666,
+            "units": -11.774960994666653
           },
           "probability": {
-            "accuracy": 0.6259541984732825,
-            "actual_rate": 0.6259541984732825,
-            "auc": 0.6433549029367844,
-            "avg_probability": 0.6651592373802854,
-            "brier": 0.22116623797485901,
+            "accuracy": 0.6277372262773723,
+            "actual_rate": 0.6277372262773723,
+            "auc": 0.6488828089375285,
+            "avg_probability": 0.6624009694181374,
+            "brier": 0.21917101264738206,
             "calibration": [
               {
-                "actual_rate": 0.5405405405405406,
-                "avg_probability": 0.54197851400314,
-                "bias": 0.00143797346259944,
+                "actual_rate": 0.5365853658536586,
+                "avg_probability": 0.543018252635998,
+                "bias": 0.006432886782339442,
                 "bucket": "(0.5, 0.6]",
-                "rows": 37
+                "rows": 41
               },
               {
-                "actual_rate": 0.5652173913043478,
-                "avg_probability": 0.652039539553251,
-                "bias": 0.08682214824890322,
+                "actual_rate": 0.574468085106383,
+                "avg_probability": 0.6513651180940407,
+                "bias": 0.07689703298765771,
                 "bucket": "(0.6, 0.7]",
-                "rows": 46
+                "rows": 47
               },
               {
-                "actual_rate": 0.6944444444444444,
-                "avg_probability": 0.7474840663560424,
-                "bias": 0.053039621911597945,
+                "actual_rate": 0.7027027027027027,
+                "avg_probability": 0.7484220008474286,
+                "bias": 0.04571929814472586,
                 "bucket": "(0.7, 0.8]",
-                "rows": 36
+                "rows": 37
               },
               {
                 "actual_rate": 0.9090909090909091,
@@ -3291,18 +3456,18 @@
                 "rows": 1
               }
             ],
-            "ece_10": 0.05173313248816119,
-            "home_probability_bias": 0.03920503890700289,
-            "log_loss": 0.6283522070639967,
-            "rows": 131,
-            "sharpness_std": 0.10087551273887384
+            "ece_10": 0.046643161090631775,
+            "home_probability_bias": 0.034663743140765146,
+            "log_loss": 0.6243094603339,
+            "rows": 137,
+            "sharpness_std": 0.10124908799304236
           },
-          "rows": 131,
+          "rows": 137,
           "segment": "model_favorite",
           "totals": {
             "book": {
-              "mae": 10.851145038167939,
-              "rows": 131
+              "mae": 10.967153284671532,
+              "rows": 137
             },
             "model": null
           },
@@ -3321,54 +3486,55 @@
             12,
             13,
             14,
-            15
+            15,
+            16
           ],
           "winner": {
-            "hit_rate": 0.6259541984732825,
-            "losses": 49,
-            "wins": 82
+            "hit_rate": 0.6277372262773723,
+            "losses": 51,
+            "wins": 86
           }
         },
         {
           "book_ats": {
-            "bets": 90,
-            "hit_rate": 0.5111111111111111,
-            "losses": 44,
+            "bets": 99,
+            "hit_rate": 0.5050505050505051,
+            "losses": 49,
             "no_bet": 0,
-            "pushes": 3,
-            "roi": -0.024242424242424225,
-            "units": -2.1818181818181803,
-            "wins": 46
+            "pushes": 4,
+            "roi": -0.035812672176308534,
+            "units": -3.5454545454545445,
+            "wins": 50
           },
           "book_margin": {
-            "avg_actual_margin": -4.075268817204301,
-            "avg_predicted_margin": -3.650537634408602,
-            "home_margin_bias": 0.42473118279569894,
-            "mae": 8.06989247311828,
-            "rmse": 10.485140535205561,
-            "rows": 93
+            "avg_actual_margin": -3.650485436893204,
+            "avg_predicted_margin": -3.5194174757281553,
+            "home_margin_bias": 0.13106796116504854,
+            "mae": 8.04368932038835,
+            "rmse": 10.639161037075034,
+            "rows": 103
           },
-          "close_game_winner_hit_rate": 0.52,
-          "close_games": 25,
+          "close_game_winner_hit_rate": 0.5185185185185185,
+          "close_games": 27,
           "margin": {
-            "avg_actual_margin": -4.075268817204301,
-            "avg_predicted_margin": -4.147055804047934,
-            "home_margin_bias": -0.07178698684363333,
-            "mae": 8.879903767976563,
-            "rmse": 11.420071494714799,
-            "rows": 93
+            "avg_actual_margin": -3.650485436893204,
+            "avg_predicted_margin": -4.083284048783483,
+            "home_margin_bias": -0.432798611890278,
+            "mae": 8.946135447985228,
+            "rmse": 11.648869145052908,
+            "rows": 103
           },
           "market_probability": {
-            "accuracy": 0.6881720430107527,
-            "actual_rate": 0.3548387096774194,
-            "auc": 0.675,
-            "avg_probability": 0.3928729014804175,
-            "brier": 0.21152819569582906,
+            "accuracy": 0.7087378640776699,
+            "actual_rate": 0.3592233009708738,
+            "auc": 0.7045454545454546,
+            "avg_probability": 0.39530657796371127,
+            "brier": 0.20575505488229265,
             "calibration": [
               {
                 "actual_rate": 0.0,
-                "avg_probability": 0.09071189114573064,
-                "bias": 0.09071189114573064,
+                "avg_probability": 0.09610983981693363,
+                "bias": 0.09610983981693363,
                 "bucket": "(-0.001, 0.1]",
                 "rows": 1
               },
@@ -3380,32 +3546,32 @@
                 "rows": 5
               },
               {
-                "actual_rate": 0.2222222222222222,
-                "avg_probability": 0.25778418437594364,
-                "bias": 0.03556196215372143,
+                "actual_rate": 0.2,
+                "avg_probability": 0.2563829809065673,
+                "bias": 0.05638298090656729,
                 "bucket": "(0.2, 0.3]",
-                "rows": 18
+                "rows": 20
               },
               {
-                "actual_rate": 0.3103448275862069,
-                "avg_probability": 0.35452445142471706,
-                "bias": 0.04417962383851015,
+                "actual_rate": 0.2727272727272727,
+                "avg_probability": 0.35704267999819517,
+                "bias": 0.08431540727092246,
                 "bucket": "(0.3, 0.4]",
-                "rows": 29
+                "rows": 33
               },
               {
-                "actual_rate": 0.3888888888888889,
-                "avg_probability": 0.43442299067438916,
-                "bias": 0.04553410178550027,
+                "actual_rate": 0.42105263157894735,
+                "avg_probability": 0.43582352500971683,
+                "bias": 0.014770893430769483,
                 "bucket": "(0.4, 0.5]",
-                "rows": 18
+                "rows": 19
               },
               {
-                "actual_rate": 0.6428571428571429,
-                "avg_probability": 0.5592390352526648,
-                "bias": -0.08361810760447808,
+                "actual_rate": 0.7058823529411765,
+                "avg_probability": 0.5619746733185846,
+                "bias": -0.14390767962259188,
                 "bucket": "(0.5, 0.6]",
-                "rows": 14
+                "rows": 17
               },
               {
                 "actual_rate": 0.42857142857142855,
@@ -3422,32 +3588,32 @@
                 "rows": 1
               }
             ],
-            "ece_10": 0.06930619317504128,
-            "home_probability_bias": 0.03803419180299811,
-            "log_loss": 0.6102298064087022,
-            "rows": 93,
-            "sharpness_std": 0.13279028676776744
+            "ece_10": 0.08909153157383526,
+            "home_probability_bias": 0.036083276992837476,
+            "log_loss": 0.5984334935554261,
+            "rows": 103,
+            "sharpness_std": 0.13186198418269596
           },
           "model_line_ats": {
-            "bets": 93,
-            "hit_rate": 0.4731182795698925,
-            "losses": 49,
+            "bets": 103,
+            "hit_rate": 0.4854368932038835,
+            "losses": 53,
             "pushes": 0,
-            "roi": -0.0967741935483871,
-            "units": -9.0,
-            "wins": 44
+            "roi": -0.07325684024713153,
+            "units": -7.545454545454547,
+            "wins": 50
           },
           "moneyline": {
-            "bets": 93,
-            "roi": 0.02265042956142022,
-            "units": 2.1064899492120803
+            "bets": 103,
+            "roi": 0.008149596172901726,
+            "units": 0.8394084058088778
           },
           "probability": {
-            "accuracy": 0.6451612903225806,
-            "actual_rate": 0.3548387096774194,
-            "auc": 0.6161616161616161,
-            "avg_probability": 0.3797380735404366,
-            "brier": 0.22113321025996863,
+            "accuracy": 0.6407766990291263,
+            "actual_rate": 0.3592233009708738,
+            "auc": 0.633087633087633,
+            "avg_probability": 0.3813749755807827,
+            "brier": 0.22040864618851896,
             "calibration": [
               {
                 "actual_rate": 0.35,
@@ -3457,32 +3623,32 @@
                 "rows": 20
               },
               {
-                "actual_rate": 0.25,
-                "avg_probability": 0.35151386028472437,
-                "bias": 0.10151386028472437,
+                "actual_rate": 0.23684210526315788,
+                "avg_probability": 0.3539305414123319,
+                "bias": 0.117088436149174,
                 "bucket": "(0.3, 0.4]",
-                "rows": 32
+                "rows": 38
               },
               {
-                "actual_rate": 0.43902439024390244,
-                "avg_probability": 0.4573064265235564,
-                "bias": 0.018282036279653968,
+                "actual_rate": 0.4666666666666667,
+                "avg_probability": 0.4558806241881865,
+                "bias": -0.010786042478480196,
                 "bucket": "(0.4, 0.5]",
-                "rows": 41
+                "rows": 45
               }
             ],
-            "ece_10": 0.06107928165476754,
-            "home_probability_bias": 0.02489936386301722,
-            "log_loss": 0.6331809311086093,
-            "rows": 93,
-            "sharpness_std": 0.08049194287288217
+            "ece_10": 0.06424367633511265,
+            "home_probability_bias": 0.02215167460990891,
+            "log_loss": 0.6316717386962895,
+            "rows": 103,
+            "sharpness_std": 0.07796110198024456
           },
-          "rows": 93,
+          "rows": 103,
           "segment": "model_dog",
           "totals": {
             "book": {
-              "mae": 9.811827956989248,
-              "rows": 93
+              "mae": 9.66504854368932,
+              "rows": 103
             },
             "model": null
           },
@@ -3501,49 +3667,50 @@
             12,
             13,
             14,
-            15
+            15,
+            16
           ],
           "winner": {
-            "hit_rate": 0.6451612903225806,
-            "losses": 33,
-            "wins": 60
+            "hit_rate": 0.6407766990291263,
+            "losses": 37,
+            "wins": 66
           }
         },
         {
           "book_ats": {
-            "bets": 127,
-            "hit_rate": 0.5118110236220472,
-            "losses": 62,
+            "bets": 133,
+            "hit_rate": 0.5037593984962406,
+            "losses": 66,
             "no_bet": 0,
-            "pushes": 4,
-            "roi": -0.02290622763063708,
-            "units": -2.909090909090909,
-            "wins": 65
+            "pushes": 6,
+            "roi": -0.03827751196172249,
+            "units": -5.090909090909091,
+            "wins": 67
           },
           "book_margin": {
-            "avg_actual_margin": 5.465648854961832,
-            "avg_predicted_margin": 6.2251908396946565,
-            "home_margin_bias": 0.7595419847328244,
-            "mae": 9.767175572519085,
-            "rmse": 12.27445370435923,
-            "rows": 131
+            "avg_actual_margin": 5.705035971223022,
+            "avg_predicted_margin": 6.129496402877698,
+            "home_margin_bias": 0.4244604316546763,
+            "mae": 9.719424460431656,
+            "rmse": 12.37091622901569,
+            "rows": 139
           },
-          "close_game_winner_hit_rate": 0.5666666666666667,
-          "close_games": 30,
+          "close_game_winner_hit_rate": 0.5625,
+          "close_games": 32,
           "margin": {
-            "avg_actual_margin": 5.465648854961832,
-            "avg_predicted_margin": 5.24291979878872,
-            "home_margin_bias": -0.22272905617311226,
-            "mae": 10.233455575330323,
-            "rmse": 12.905582152251867,
-            "rows": 131
+            "avg_actual_margin": 5.705035971223022,
+            "avg_predicted_margin": 5.05239297106299,
+            "home_margin_bias": -0.652643000160031,
+            "mae": 10.25458566181252,
+            "rmse": 13.04453290438816,
+            "rows": 139
           },
           "market_probability": {
-            "accuracy": 0.6564885496183206,
-            "actual_rate": 0.6564885496183206,
-            "auc": 0.6069767441860465,
-            "avg_probability": 0.6798874244645792,
-            "brier": 0.21798452719319344,
+            "accuracy": 0.6690647482014388,
+            "actual_rate": 0.6690647482014388,
+            "auc": 0.5896446937821412,
+            "avg_probability": 0.6782472385368478,
+            "brier": 0.2162646013715189,
             "calibration": [
               {
                 "actual_rate": 0.0,
@@ -3553,30 +3720,30 @@
                 "rows": 1
               },
               {
-                "actual_rate": 0.5882352941176471,
-                "avg_probability": 0.5661165408240892,
-                "bias": -0.022118753293557836,
+                "actual_rate": 0.6052631578947368,
+                "avg_probability": 0.5676387991570995,
+                "bias": -0.037624358737637364,
                 "bucket": "(0.5, 0.6]",
-                "rows": 34
-              },
-              {
-                "actual_rate": 0.625,
-                "avg_probability": 0.6428251619612175,
-                "bias": 0.01782516196121753,
-                "bucket": "(0.6, 0.7]",
-                "rows": 40
-              },
-              {
-                "actual_rate": 0.7105263157894737,
-                "avg_probability": 0.7453257588288598,
-                "bias": 0.03479944303938609,
-                "bucket": "(0.7, 0.8]",
                 "rows": 38
               },
               {
+                "actual_rate": 0.6585365853658537,
+                "avg_probability": 0.6435264866876164,
+                "bias": -0.015010098678237327,
+                "bucket": "(0.6, 0.7]",
+                "rows": 41
+              },
+              {
+                "actual_rate": 0.7073170731707317,
+                "avg_probability": 0.7450728741724594,
+                "bias": 0.03775580100172771,
+                "bucket": "(0.7, 0.8]",
+                "rows": 41
+              },
+              {
                 "actual_rate": 0.75,
-                "avg_probability": 0.841045147128248,
-                "bias": 0.09104514712824796,
+                "avg_probability": 0.8405209652840906,
+                "bias": 0.0905209652840906,
                 "bucket": "(0.8, 0.9]",
                 "rows": 16
               },
@@ -3588,32 +3755,32 @@
                 "rows": 2
               }
             ],
-            "ece_10": 0.02991574603919707,
-            "home_probability_bias": 0.023398874846258577,
-            "log_loss": 0.6248820112790684,
-            "rows": 131,
-            "sharpness_std": 0.10009321081111619
+            "ece_10": 0.03393007492525715,
+            "home_probability_bias": 0.009182490335408966,
+            "log_loss": 0.6216743806183722,
+            "rows": 139,
+            "sharpness_std": 0.09885808251970371
           },
           "model_line_ats": {
-            "bets": 131,
-            "hit_rate": 0.4732824427480916,
-            "losses": 69,
+            "bets": 139,
+            "hit_rate": 0.48201438848920863,
+            "losses": 72,
             "pushes": 0,
-            "roi": -0.09646079111727969,
-            "units": -12.63636363636364,
-            "wins": 62
+            "roi": -0.07979071288423809,
+            "units": -11.090909090909093,
+            "wins": 67
           },
           "moneyline": {
-            "bets": 131,
-            "roi": -0.06043221620826214,
-            "units": -7.91662032328234
+            "bets": 139,
+            "roi": -0.07379664822957088,
+            "units": -10.257734103910353
           },
           "probability": {
-            "accuracy": 0.6335877862595419,
-            "actual_rate": 0.6564885496183206,
-            "auc": 0.6242894056847546,
-            "avg_probability": 0.6454707984631414,
-            "brier": 0.2177884275059707,
+            "accuracy": 0.6258992805755396,
+            "actual_rate": 0.6690647482014388,
+            "auc": 0.6091631603553063,
+            "avg_probability": 0.6402287788098555,
+            "brier": 0.21759671673878658,
             "calibration": [
               {
                 "actual_rate": 1.0,
@@ -3630,32 +3797,32 @@
                 "rows": 3
               },
               {
-                "actual_rate": 0.5294117647058824,
-                "avg_probability": 0.4637350280828728,
-                "bias": -0.06567673662300955,
+                "actual_rate": 0.6,
+                "avg_probability": 0.46093008024652854,
+                "bias": -0.13906991975347144,
                 "bucket": "(0.4, 0.5]",
-                "rows": 17
+                "rows": 20
               },
               {
-                "actual_rate": 0.5652173913043478,
-                "avg_probability": 0.5463627139247533,
-                "bias": -0.018854677379594453,
+                "actual_rate": 0.5769230769230769,
+                "avg_probability": 0.5486089451976247,
+                "bias": -0.028314131725452163,
                 "bucket": "(0.5, 0.6]",
-                "rows": 23
+                "rows": 26
               },
               {
-                "actual_rate": 0.6410256410256411,
-                "avg_probability": 0.6553834136525455,
-                "bias": 0.014357772626904408,
+                "actual_rate": 0.65,
+                "avg_probability": 0.6545073715854912,
+                "bias": 0.004507371585491193,
                 "bucket": "(0.6, 0.7]",
-                "rows": 39
+                "rows": 40
               },
               {
-                "actual_rate": 0.6944444444444444,
-                "avg_probability": 0.7474840663560424,
-                "bias": 0.053039621911597945,
+                "actual_rate": 0.7027027027027027,
+                "avg_probability": 0.7484220008474286,
+                "bias": 0.04571929814472586,
                 "bucket": "(0.7, 0.8]",
-                "rows": 36
+                "rows": 37
               },
               {
                 "actual_rate": 0.9090909090909091,
@@ -3672,18 +3839,18 @@
                 "rows": 1
               }
             ],
-            "ece_10": 0.048718201861542486,
-            "home_probability_bias": -0.011017751155179223,
-            "log_loss": 0.6215806122565286,
-            "rows": 131,
-            "sharpness_std": 0.12627047756063497
+            "ece_10": 0.055769910323590806,
+            "home_probability_bias": -0.028835969391583283,
+            "log_loss": 0.6212638582066092,
+            "rows": 139,
+            "sharpness_std": 0.12720080727703342
           },
-          "rows": 131,
+          "rows": 139,
           "segment": "book_home_favorite",
           "totals": {
             "book": {
-              "mae": 10.805343511450381,
-              "rows": 131
+              "mae": 10.859712230215827,
+              "rows": 139
             },
             "model": null
           },
@@ -3702,54 +3869,55 @@
             12,
             13,
             14,
-            15
+            15,
+            16
           ],
           "winner": {
-            "hit_rate": 0.6335877862595419,
-            "losses": 48,
-            "wins": 83
+            "hit_rate": 0.6258992805755396,
+            "losses": 52,
+            "wins": 87
           }
         },
         {
           "book_ats": {
-            "bets": 90,
+            "bets": 98,
             "hit_rate": 0.5,
-            "losses": 45,
+            "losses": 49,
             "no_bet": 0,
             "pushes": 3,
-            "roi": -0.045454545454545435,
-            "units": -4.090909090909089,
-            "wins": 45
+            "roi": -0.04545454545454545,
+            "units": -4.454545454545454,
+            "wins": 49
           },
           "book_margin": {
-            "avg_actual_margin": -5.236559139784946,
-            "avg_predicted_margin": -5.182795698924731,
-            "home_margin_bias": 0.053763440860215055,
-            "mae": 8.053763440860216,
-            "rmse": 10.737333122365403,
-            "rows": 93
+            "avg_actual_margin": -5.316831683168317,
+            "avg_predicted_margin": -5.108910891089109,
+            "home_margin_bias": 0.2079207920792079,
+            "mae": 7.920792079207921,
+            "rmse": 10.535888690331229,
+            "rows": 101
           },
-          "close_game_winner_hit_rate": 0.4230769230769231,
-          "close_games": 26,
+          "close_game_winner_hit_rate": 0.4444444444444444,
+          "close_games": 27,
           "margin": {
-            "avg_actual_margin": -5.236559139784946,
-            "avg_predicted_margin": -3.214482353527636,
-            "home_margin_bias": 2.0220767862573097,
-            "mae": 8.947568785912326,
-            "rmse": 11.569955133048099,
-            "rows": 93
+            "avg_actual_margin": -5.316831683168317,
+            "avg_predicted_margin": -3.246838769114933,
+            "home_margin_bias": 2.069992914053384,
+            "mae": 8.808826059029244,
+            "rmse": 11.385650028891137,
+            "rows": 101
           },
           "market_probability": {
-            "accuracy": 0.6666666666666666,
-            "actual_rate": 0.3118279569892473,
-            "auc": 0.6247306034482758,
-            "avg_probability": 0.35709742012524753,
-            "brier": 0.20816466070922796,
+            "accuracy": 0.6831683168316832,
+            "actual_rate": 0.297029702970297,
+            "auc": 0.6401408450704226,
+            "avg_probability": 0.3571971401680792,
+            "brier": 0.20245760637331567,
             "calibration": [
               {
                 "actual_rate": 0.0,
-                "avg_probability": 0.09071189114573064,
-                "bias": 0.09071189114573064,
+                "avg_probability": 0.09610983981693363,
+                "bias": 0.09610983981693363,
                 "bucket": "(-0.001, 0.1]",
                 "rows": 1
               },
@@ -3761,25 +3929,25 @@
                 "rows": 5
               },
               {
-                "actual_rate": 0.2222222222222222,
-                "avg_probability": 0.25778418437594364,
-                "bias": 0.03556196215372143,
+                "actual_rate": 0.2,
+                "avg_probability": 0.2563829809065673,
+                "bias": 0.05638298090656729,
                 "bucket": "(0.2, 0.3]",
-                "rows": 18
+                "rows": 20
               },
               {
-                "actual_rate": 0.3235294117647059,
-                "avg_probability": 0.3526930944551131,
-                "bias": 0.0291636826904072,
+                "actual_rate": 0.28205128205128205,
+                "avg_probability": 0.35559867573569176,
+                "bias": 0.07354739368440971,
                 "bucket": "(0.3, 0.4]",
-                "rows": 34
+                "rows": 39
               },
               {
-                "actual_rate": 0.41935483870967744,
-                "avg_probability": 0.43796072794494256,
-                "bias": 0.018605889235265127,
+                "actual_rate": 0.4375,
+                "avg_probability": 0.4398096331677346,
+                "bias": 0.0023096331677345816,
                 "bucket": "(0.4, 0.5]",
-                "rows": 31
+                "rows": 32
               },
               {
                 "actual_rate": 0.25,
@@ -3789,32 +3957,32 @@
                 "rows": 4
               }
             ],
-            "ece_10": 0.0452694631360002,
-            "home_probability_bias": 0.04526946313600022,
-            "log_loss": 0.603526029140533,
-            "rows": 93,
-            "sharpness_std": 0.09206312502799167
+            "ece_10": 0.06016743719778222,
+            "home_probability_bias": 0.06016743719778217,
+            "log_loss": 0.5917170270104375,
+            "rows": 101,
+            "sharpness_std": 0.09087329701425148
           },
           "model_line_ats": {
-            "bets": 93,
-            "hit_rate": 0.40860215053763443,
-            "losses": 55,
+            "bets": 101,
+            "hit_rate": 0.40594059405940597,
+            "losses": 60,
             "pushes": 0,
-            "roi": -0.21994134897360704,
-            "units": -20.454545454545453,
-            "wins": 38
+            "roi": -0.22502250225022502,
+            "units": -22.727272727272727,
+            "wins": 41
           },
           "moneyline": {
-            "bets": 93,
-            "roi": -0.01355631119940022,
-            "units": -1.2607369415442204
+            "bets": 101,
+            "roi": -0.006711074108390329,
+            "units": -0.6778184849474232
           },
           "probability": {
-            "accuracy": 0.6344086021505376,
-            "actual_rate": 0.3118279569892473,
-            "auc": 0.5770474137931034,
-            "avg_probability": 0.40747125093985437,
-            "brier": 0.2258912013505533,
+            "accuracy": 0.6435643564356436,
+            "actual_rate": 0.297029702970297,
+            "auc": 0.5784037558685445,
+            "avg_probability": 0.40632430733203523,
+            "brier": 0.2225997590437372,
             "calibration": [
               {
                 "actual_rate": 0.3157894736842105,
@@ -3824,25 +3992,25 @@
                 "rows": 19
               },
               {
-                "actual_rate": 0.20689655172413793,
-                "avg_probability": 0.3476091137290023,
-                "bias": 0.14071256200486434,
+                "actual_rate": 0.2,
+                "avg_probability": 0.3509023240770999,
+                "bias": 0.15090232407709991,
                 "bucket": "(0.3, 0.4]",
-                "rows": 29
+                "rows": 35
               },
               {
-                "actual_rate": 0.375,
-                "avg_probability": 0.452752833752374,
-                "bias": 0.07775283375237402,
+                "actual_rate": 0.36,
+                "avg_probability": 0.4518410593415129,
+                "bias": 0.09184105934151293,
                 "bucket": "(0.4, 0.5]",
-                "rows": 24
+                "rows": 25
               },
               {
-                "actual_rate": 0.5,
-                "avg_probability": 0.5347758998462039,
-                "bias": 0.034775899846203884,
+                "actual_rate": 0.4666666666666667,
+                "avg_probability": 0.5333277188625117,
+                "bias": 0.06666105219584506,
                 "bucket": "(0.5, 0.6]",
-                "rows": 14
+                "rows": 15
               },
               {
                 "actual_rate": 0.14285714285714285,
@@ -3852,18 +4020,18 @@
                 "rows": 7
               }
             ],
-            "ece_10": 0.11656015966326738,
-            "home_probability_bias": 0.09564329395060706,
-            "log_loss": 0.6427194141169786,
-            "rows": 93,
-            "sharpness_std": 0.11344488425980842
+            "ece_10": 0.12855468863181158,
+            "home_probability_bias": 0.10929460436173821,
+            "log_loss": 0.6360089986212222,
+            "rows": 101,
+            "sharpness_std": 0.1101076504501852
           },
-          "rows": 93,
+          "rows": 101,
           "segment": "book_home_dog",
           "totals": {
             "book": {
-              "mae": 9.876344086021506,
-              "rows": 93
+              "mae": 9.787128712871286,
+              "rows": 101
             },
             "model": null
           },
@@ -3882,56 +4050,57 @@
             12,
             13,
             14,
-            15
+            15,
+            16
           ],
           "winner": {
-            "hit_rate": 0.6344086021505376,
-            "losses": 34,
-            "wins": 59
+            "hit_rate": 0.6435643564356436,
+            "losses": 36,
+            "wins": 65
           }
         }
       ],
       "home_away": [
         {
           "book_ats": {
-            "bets": 115,
-            "hit_rate": 0.48695652173913045,
-            "losses": 59,
+            "bets": 120,
+            "hit_rate": 0.48333333333333334,
+            "losses": 62,
             "no_bet": 0,
-            "pushes": 5,
-            "roi": -0.07035573122529643,
-            "units": -8.090909090909088,
-            "wins": 56
+            "pushes": 6,
+            "roi": -0.07727272727272726,
+            "units": -9.272727272727272,
+            "wins": 58
           },
           "book_margin": {
-            "avg_actual_margin": -0.5083333333333333,
-            "avg_predicted_margin": -0.39166666666666666,
-            "home_margin_bias": 0.11666666666666667,
-            "mae": 8.741666666666667,
-            "rmse": 11.671189599465286,
-            "rows": 120
+            "avg_actual_margin": -0.7301587301587301,
+            "avg_predicted_margin": -0.5238095238095238,
+            "home_margin_bias": 0.20634920634920634,
+            "mae": 8.5,
+            "rmse": 11.439280696667202,
+            "rows": 126
           },
-          "close_game_winner_hit_rate": 0.39285714285714285,
-          "close_games": 28,
+          "close_game_winner_hit_rate": 0.41379310344827586,
+          "close_games": 29,
           "margin": {
-            "avg_actual_margin": -0.5083333333333333,
-            "avg_predicted_margin": 2.9244163373118615,
-            "home_margin_bias": 3.4327496706451948,
-            "mae": 9.430094680131921,
-            "rmse": 12.376093769704756,
-            "rows": 120
+            "avg_actual_margin": -0.7301587301587301,
+            "avg_predicted_margin": 2.7249411712446747,
+            "home_margin_bias": 3.455099901403405,
+            "mae": 9.225644501448203,
+            "rmse": 12.165112704413536,
+            "rows": 126
           },
           "market_probability": {
-            "accuracy": 0.675,
-            "actual_rate": 0.48333333333333334,
-            "auc": 0.7531979977753059,
-            "avg_probability": 0.511989740818312,
-            "brier": 0.20324438140828913,
+            "accuracy": 0.6904761904761905,
+            "actual_rate": 0.46825396825396826,
+            "auc": 0.7699215785479383,
+            "avg_probability": 0.5063863371907864,
+            "brier": 0.19822011496143402,
             "calibration": [
               {
                 "actual_rate": 0.0,
-                "avg_probability": 0.09071189114573064,
-                "bias": 0.09071189114573064,
+                "avg_probability": 0.09610983981693363,
+                "bias": 0.09610983981693363,
                 "bucket": "(-0.001, 0.1]",
                 "rows": 1
               },
@@ -3943,81 +4112,81 @@
                 "rows": 5
               },
               {
-                "actual_rate": 0.25,
-                "avg_probability": 0.25375067428705617,
-                "bias": 0.003750674287056166,
+                "actual_rate": 0.21428571428571427,
+                "avg_probability": 0.2523251707720739,
+                "bias": 0.03803945648635962,
                 "bucket": "(0.2, 0.3]",
-                "rows": 12
+                "rows": 14
               },
               {
-                "actual_rate": 0.3157894736842105,
-                "avg_probability": 0.3467622143566251,
-                "bias": 0.030972740672414567,
+                "actual_rate": 0.2727272727272727,
+                "avg_probability": 0.35006516556101447,
+                "bias": 0.07733789283374176,
                 "bucket": "(0.3, 0.4]",
-                "rows": 19
+                "rows": 22
               },
               {
                 "actual_rate": 0.4090909090909091,
-                "avg_probability": 0.44061775574859696,
-                "bias": 0.031526846657687846,
+                "avg_probability": 0.44225832629535466,
+                "bias": 0.03316741720444555,
                 "bucket": "(0.4, 0.5]",
                 "rows": 22
               },
               {
-                "actual_rate": 0.4666666666666667,
-                "avg_probability": 0.5559826217062666,
-                "bias": 0.08931595503959988,
+                "actual_rate": 0.4375,
+                "avg_probability": 0.5586142720416322,
+                "bias": 0.12111427204163216,
                 "bucket": "(0.5, 0.6]",
-                "rows": 15
+                "rows": 16
               },
               {
-                "actual_rate": 0.631578947368421,
-                "avg_probability": 0.6449285786141814,
-                "bias": 0.013349631245760385,
+                "actual_rate": 0.6666666666666666,
+                "avg_probability": 0.6470493569490453,
+                "bias": -0.019617309717621323,
                 "bucket": "(0.6, 0.7]",
-                "rows": 19
+                "rows": 18
               },
               {
-                "actual_rate": 0.7391304347826086,
-                "avg_probability": 0.7485950697373064,
-                "bias": 0.009464634954697737,
+                "actual_rate": 0.75,
+                "avg_probability": 0.7482775947162527,
+                "bias": -0.0017224052837473414,
                 "bucket": "(0.7, 0.8]",
-                "rows": 23
+                "rows": 24
               },
               {
                 "actual_rate": 1.0,
-                "avg_probability": 0.8383980227800503,
-                "bias": -0.16160197721994973,
+                "avg_probability": 0.8363012954034208,
+                "bias": -0.1636987045965792,
                 "bucket": "(0.8, 0.9]",
                 "rows": 4
               }
             ],
-            "ece_10": 0.039429872632975246,
-            "home_probability_bias": 0.028656407484978608,
-            "log_loss": 0.5917485516804087,
-            "rows": 120,
-            "sharpness_std": 0.19062922292095805
+            "ece_10": 0.05478703751004733,
+            "home_probability_bias": 0.03813236893681815,
+            "log_loss": 0.5812536358222038,
+            "rows": 126,
+            "sharpness_std": 0.19106367953839803
           },
           "model_line_ats": {
-            "bets": 120,
-            "hit_rate": 0.35833333333333334,
-            "losses": 77,
+            "bets": 126,
+            "hit_rate": 0.35714285714285715,
+            "losses": 81,
             "pushes": 0,
-            "roi": -0.315909090909091,
-            "units": -37.909090909090914,
-            "wins": 43
+            "roi": -0.3181818181818182,
+            "units": -40.09090909090909,
+            "wins": 45
           },
           "moneyline": {
-            "bets": 120,
-            "roi": -0.034441887634878654,
-            "units": -4.1330265161854385
+            "bets": 126,
+            "roi": -0.026371070090595746,
+            "units": -3.322754831415064
           },
           "probability": {
-            "accuracy": 0.65,
-            "actual_rate": 0.48333333333333334,
-            "auc": 0.7480533926585095,
-            "avg_probability": 0.5796030200096507,
-            "brier": 0.21532292734775355,
+            "accuracy": 0.6587301587301587,
+            "actual_rate": 0.46825396825396826,
+            "auc": 0.7647356438148243,
+            "avg_probability": 0.5738817144078198,
+            "brier": 0.21184025742673432,
             "calibration": [
               {
                 "actual_rate": 0.125,
@@ -4027,25 +4196,25 @@
                 "rows": 8
               },
               {
-                "actual_rate": 0.18181818181818182,
-                "avg_probability": 0.3445159653817969,
-                "bias": 0.16269778356361508,
+                "actual_rate": 0.14285714285714285,
+                "avg_probability": 0.3443721380227115,
+                "bias": 0.20151499516556864,
                 "bucket": "(0.3, 0.4]",
-                "rows": 11
+                "rows": 14
               },
               {
-                "actual_rate": 0.34782608695652173,
-                "avg_probability": 0.4543842406746913,
-                "bias": 0.10655815371816957,
+                "actual_rate": 0.3333333333333333,
+                "avg_probability": 0.45336650037494786,
+                "bias": 0.12003316704161454,
                 "bucket": "(0.4, 0.5]",
-                "rows": 23
+                "rows": 24
               },
               {
-                "actual_rate": 0.5333333333333333,
-                "avg_probability": 0.5387276228782529,
-                "bias": 0.005394289544919606,
+                "actual_rate": 0.5,
+                "avg_probability": 0.5371229705165383,
+                "bias": 0.037122970516538345,
                 "bucket": "(0.5, 0.6]",
-                "rows": 15
+                "rows": 16
               },
               {
                 "actual_rate": 0.4666666666666667,
@@ -4055,11 +4224,11 @@
                 "rows": 30
               },
               {
-                "actual_rate": 0.68,
-                "avg_probability": 0.7510681659684384,
-                "bias": 0.07106816596843835,
+                "actual_rate": 0.6923076923076923,
+                "avg_probability": 0.752265068913396,
+                "bias": 0.05995737660570366,
                 "bucket": "(0.7, 0.8]",
-                "rows": 25
+                "rows": 26
               },
               {
                 "actual_rate": 1.0,
@@ -4076,18 +4245,18 @@
                 "rows": 1
               }
             ],
-            "ece_10": 0.11519907209402146,
-            "home_probability_bias": 0.09626968667631736,
-            "log_loss": 0.6154895785007309,
-            "rows": 120,
-            "sharpness_std": 0.1690712310338241
+            "ece_10": 0.12365573226595056,
+            "home_probability_bias": 0.10562774615385151,
+            "log_loss": 0.6083617278665475,
+            "rows": 126,
+            "sharpness_std": 0.17051736137078807
           },
-          "rows": 120,
+          "rows": 126,
           "segment": "ats_bet_home",
           "totals": {
             "book": {
-              "mae": 10.691666666666666,
-              "rows": 120
+              "mae": 10.73015873015873,
+              "rows": 126
             },
             "model": null
           },
@@ -4106,49 +4275,50 @@
             12,
             13,
             14,
-            15
+            15,
+            16
           ],
           "winner": {
-            "hit_rate": 0.65,
-            "losses": 42,
-            "wins": 78
+            "hit_rate": 0.6587301587301587,
+            "losses": 43,
+            "wins": 83
           }
         },
         {
           "book_ats": {
-            "bets": 102,
-            "hit_rate": 0.5294117647058824,
-            "losses": 48,
+            "bets": 111,
+            "hit_rate": 0.5225225225225225,
+            "losses": 53,
             "no_bet": 0,
-            "pushes": 2,
-            "roi": 0.010695187165775409,
-            "units": 1.0909090909090917,
-            "wins": 54
+            "pushes": 3,
+            "roi": -0.002457002457002448,
+            "units": -0.2727272727272717,
+            "wins": 58
           },
           "book_margin": {
-            "avg_actual_margin": 2.7884615384615383,
-            "avg_predicted_margin": 3.6586538461538463,
-            "home_margin_bias": 0.8701923076923077,
-            "mae": 9.41826923076923,
-            "rmse": 11.64901365913738,
-            "rows": 104
+            "avg_actual_margin": 3.0526315789473686,
+            "avg_predicted_margin": 3.526315789473684,
+            "home_margin_bias": 0.47368421052631576,
+            "mae": 9.473684210526315,
+            "rmse": 11.845496590421366,
+            "rows": 114
           },
-          "close_game_winner_hit_rate": 0.6071428571428571,
-          "close_games": 28,
+          "close_game_winner_hit_rate": 0.6,
+          "close_games": 30,
           "margin": {
-            "avg_actual_margin": 2.7884615384615383,
-            "avg_predicted_margin": 0.3552468681329687,
-            "home_margin_bias": -2.43321467032857,
-            "mae": 10.010530921560465,
-            "rmse": 12.359905769736164,
-            "rows": 104
+            "avg_actual_margin": 3.0526315789473686,
+            "avg_predicted_margin": 0.2720115764940217,
+            "home_margin_bias": -2.780620002453347,
+            "mae": 10.11094413834579,
+            "rmse": 12.599922516832988,
+            "rows": 114
           },
           "market_probability": {
-            "accuracy": 0.6442307692307693,
-            "actual_rate": 0.5480769230769231,
-            "auc": 0.6705860395670026,
-            "avg_probability": 0.584966767099139,
-            "brier": 0.226211160954537,
+            "accuracy": 0.6578947368421053,
+            "actual_rate": 0.5614035087719298,
+            "auc": 0.6675,
+            "avg_probability": 0.5837596388382346,
+            "brier": 0.2239759942912748,
             "calibration": [
               {
                 "actual_rate": 0.16666666666666666,
@@ -4158,39 +4328,39 @@
                 "rows": 6
               },
               {
-                "actual_rate": 0.3333333333333333,
-                "avg_probability": 0.36020554257986453,
-                "bias": 0.02687220924653122,
+                "actual_rate": 0.29411764705882354,
+                "avg_probability": 0.36275968890292115,
+                "bias": 0.06864204184409761,
                 "bucket": "(0.3, 0.4]",
-                "rows": 15
+                "rows": 17
               },
               {
-                "actual_rate": 0.4,
-                "avg_probability": 0.4383191939824088,
-                "bias": 0.038319193982408795,
+                "actual_rate": 0.45454545454545453,
+                "avg_probability": 0.4403840984427003,
+                "bias": -0.014161356102754208,
                 "bucket": "(0.4, 0.5]",
-                "rows": 10
+                "rows": 11
               },
               {
-                "actual_rate": 0.6086956521739131,
-                "avg_probability": 0.5635996932336065,
-                "bias": -0.0450959589403066,
+                "actual_rate": 0.6538461538461539,
+                "avg_probability": 0.5648852268173683,
+                "bias": -0.08896092702878555,
                 "bucket": "(0.5, 0.6]",
+                "rows": 26
+              },
+              {
+                "actual_rate": 0.6521739130434783,
+                "avg_probability": 0.6407694577873676,
+                "bias": -0.011404455256110668,
+                "bucket": "(0.6, 0.7]",
                 "rows": 23
               },
               {
-                "actual_rate": 0.6190476190476191,
-                "avg_probability": 0.6409220707037742,
-                "bias": 0.02187445165615509,
-                "bucket": "(0.6, 0.7]",
-                "rows": 21
-              },
-              {
-                "actual_rate": 0.6666666666666666,
-                "avg_probability": 0.7403128154359083,
-                "bias": 0.07364614876924169,
+                "actual_rate": 0.6470588235294118,
+                "avg_probability": 0.7405485628165159,
+                "bias": 0.09348973928710413,
                 "bucket": "(0.7, 0.8]",
-                "rows": 15
+                "rows": 17
               },
               {
                 "actual_rate": 0.6666666666666666,
@@ -4207,32 +4377,32 @@
                 "rows": 2
               }
             ],
-            "ece_10": 0.052828931848359656,
-            "home_probability_bias": 0.036889844022215845,
-            "log_loss": 0.6440157498651776,
-            "rows": 104,
-            "sharpness_std": 0.17293095633220454
+            "ece_10": 0.07333646238079189,
+            "home_probability_bias": 0.02235613006630477,
+            "log_loss": 0.6398087764948266,
+            "rows": 114,
+            "sharpness_std": 0.16920528963824402
           },
           "model_line_ats": {
-            "bets": 104,
-            "hit_rate": 0.5480769230769231,
-            "losses": 47,
+            "bets": 114,
+            "hit_rate": 0.5526315789473685,
+            "losses": 51,
             "pushes": 0,
-            "roi": 0.04632867132867128,
-            "units": 4.818181818181813,
-            "wins": 57
+            "roi": 0.05502392344497608,
+            "units": 6.272727272727273,
+            "wins": 63
           },
           "moneyline": {
-            "bets": 104,
-            "roi": -0.048503180275395415,
-            "units": -5.044330748641123
+            "bets": 114,
+            "roi": -0.06677892769686589,
+            "units": -7.612797757442712
           },
           "probability": {
-            "accuracy": 0.6153846153846154,
-            "actual_rate": 0.5480769230769231,
-            "auc": 0.6662933930571109,
-            "avg_probability": 0.5086455628357684,
-            "brier": 0.22787898506878074,
+            "accuracy": 0.6052631578947368,
+            "actual_rate": 0.5614035087719298,
+            "auc": 0.66875,
+            "avg_probability": 0.506328590172984,
+            "brier": 0.22839163907316035,
             "calibration": [
               {
                 "actual_rate": 0.5,
@@ -4242,32 +4412,32 @@
                 "rows": 12
               },
               {
-                "actual_rate": 0.2857142857142857,
-                "avg_probability": 0.35517942428149596,
-                "bias": 0.06946513856721026,
+                "actual_rate": 0.2916666666666667,
+                "avg_probability": 0.35950627672294383,
+                "bias": 0.06783961005627714,
                 "bucket": "(0.3, 0.4]",
+                "rows": 24
+              },
+              {
+                "actual_rate": 0.6190476190476191,
+                "avg_probability": 0.4587539085461736,
+                "bias": -0.16029371050144547,
+                "bucket": "(0.4, 0.5]",
                 "rows": 21
               },
               {
-                "actual_rate": 0.5555555555555556,
-                "avg_probability": 0.461040330663773,
-                "bias": -0.0945152248917826,
-                "bucket": "(0.4, 0.5]",
-                "rows": 18
-              },
-              {
-                "actual_rate": 0.5454545454545454,
-                "avg_probability": 0.5441950306791994,
-                "bias": -0.0012595147753460267,
+                "actual_rate": 0.56,
+                "avg_probability": 0.5467912331924523,
+                "bias": -0.01320876680754779,
                 "bucket": "(0.5, 0.6]",
-                "rows": 22
+                "rows": 25
               },
               {
-                "actual_rate": 0.75,
-                "avg_probability": 0.6539122386271492,
-                "bias": -0.0960877613728508,
+                "actual_rate": 0.7647058823529411,
+                "avg_probability": 0.651937502882633,
+                "bias": -0.11276837947030816,
                 "bucket": "(0.6, 0.7]",
-                "rows": 16
+                "rows": 17
               },
               {
                 "actual_rate": 0.7272727272727273,
@@ -4284,18 +4454,18 @@
                 "rows": 4
               }
             ],
-            "ece_10": 0.07609795918373868,
-            "home_probability_bias": -0.03943136024115468,
-            "log_loss": 0.6475116951768898,
-            "rows": 104,
-            "sharpness_std": 0.15979602394006892
+            "ece_10": 0.091496776080588,
+            "home_probability_bias": -0.055074918598945755,
+            "log_loss": 0.6485877845638343,
+            "rows": 114,
+            "sharpness_std": 0.15495285677488385
           },
-          "rows": 104,
+          "rows": 114,
           "segment": "ats_bet_away",
           "totals": {
             "book": {
-              "mae": 10.10576923076923,
-              "rows": 104
+              "mae": 10.052631578947368,
+              "rows": 114
             },
             "model": null
           },
@@ -4314,89 +4484,90 @@
             12,
             13,
             14,
-            15
+            15,
+            16
           ],
           "winner": {
-            "hit_rate": 0.6153846153846154,
-            "losses": 40,
-            "wins": 64
+            "hit_rate": 0.6052631578947368,
+            "losses": 45,
+            "wins": 69
           }
         },
         {
           "book_ats": {
-            "bets": 127,
-            "hit_rate": 0.5039370078740157,
-            "losses": 63,
+            "bets": 132,
+            "hit_rate": 0.5,
+            "losses": 66,
             "no_bet": 0,
-            "pushes": 4,
-            "roi": -0.03793843951324266,
-            "units": -4.818181818181818,
-            "wins": 64
+            "pushes": 5,
+            "roi": -0.045454545454545456,
+            "units": -6.0,
+            "wins": 66
           },
           "book_margin": {
-            "avg_actual_margin": 4.641221374045801,
-            "avg_predicted_margin": 5.137404580152672,
-            "home_margin_bias": 0.4961832061068702,
-            "mae": 9.755725190839694,
-            "rmse": 12.428267460151824,
-            "rows": 131
+            "avg_actual_margin": 4.613138686131387,
+            "avg_predicted_margin": 5.098540145985401,
+            "home_margin_bias": 0.4854014598540146,
+            "mae": 9.653284671532846,
+            "rmse": 12.329198030999066,
+            "rows": 137
           },
-          "close_game_winner_hit_rate": 0.4838709677419355,
-          "close_games": 31,
+          "close_game_winner_hit_rate": 0.5,
+          "close_games": 32,
           "margin": {
-            "avg_actual_margin": 4.641221374045801,
-            "avg_predicted_margin": 5.904975759845114,
-            "home_margin_bias": 1.2637543857993137,
-            "mae": 10.281492572796171,
-            "rmse": 13.000012543146264,
-            "rows": 131
+            "avg_actual_margin": 4.613138686131387,
+            "avg_predicted_margin": 5.802409958553621,
+            "home_margin_bias": 1.1892712724222352,
+            "mae": 10.17245903511982,
+            "rmse": 12.891588829757248,
+            "rows": 137
           },
           "market_probability": {
-            "accuracy": 0.6412213740458015,
-            "actual_rate": 0.6259541984732825,
-            "auc": 0.6625186660029866,
-            "avg_probability": 0.6544895636551836,
-            "brier": 0.21559667411110256,
+            "accuracy": 0.6496350364963503,
+            "actual_rate": 0.6277372262773723,
+            "auc": 0.6632466940264478,
+            "avg_probability": 0.6542824801703325,
+            "brier": 0.21398705971875817,
             "calibration": [
               {
-                "actual_rate": 0.4,
-                "avg_probability": 0.3420712240314101,
-                "bias": -0.05792877596858992,
+                "actual_rate": 0.3333333333333333,
+                "avg_probability": 0.34765665229192316,
+                "bias": 0.014323318958589848,
                 "bucket": "(0.3, 0.4]",
-                "rows": 5
+                "rows": 6
               },
               {
                 "actual_rate": 0.42857142857142855,
-                "avg_probability": 0.44694062386815825,
-                "bias": 0.0183691952967297,
+                "avg_probability": 0.44951866329877754,
+                "bias": 0.020947234727348996,
                 "bucket": "(0.4, 0.5]",
                 "rows": 14
               },
               {
-                "actual_rate": 0.5,
-                "avg_probability": 0.5613827406845683,
-                "bias": 0.06138274068456828,
+                "actual_rate": 0.48,
+                "avg_probability": 0.5628509921400702,
+                "bias": 0.08285099214007019,
                 "bucket": "(0.5, 0.6]",
-                "rows": 24
+                "rows": 25
               },
               {
-                "actual_rate": 0.6666666666666666,
-                "avg_probability": 0.6487770882532944,
-                "bias": -0.017889578413372242,
+                "actual_rate": 0.7058823529411765,
+                "avg_probability": 0.6494477467088906,
+                "bias": -0.05643460623228591,
                 "bucket": "(0.6, 0.7]",
-                "rows": 33
+                "rows": 34
               },
               {
-                "actual_rate": 0.7027027027027027,
-                "avg_probability": 0.7461046862928105,
-                "bias": 0.04340198359010772,
+                "actual_rate": 0.7,
+                "avg_probability": 0.7457870599602037,
+                "bias": 0.04578705996020371,
                 "bucket": "(0.7, 0.8]",
-                "rows": 37
+                "rows": 40
               },
               {
                 "actual_rate": 0.75,
-                "avg_probability": 0.841045147128248,
-                "bias": 0.09104514712824796,
+                "avg_probability": 0.8405209652840906,
+                "bias": 0.0905209652840906,
                 "bucket": "(0.8, 0.9]",
                 "rows": 16
               },
@@ -4408,53 +4579,53 @@
                 "rows": 2
               }
             ],
-            "ece_10": 0.04834679547940549,
-            "home_probability_bias": 0.02853536518190114,
-            "log_loss": 0.620122841157391,
-            "rows": 131,
-            "sharpness_std": 0.135499460432911
+            "ece_10": 0.06012675428524261,
+            "home_probability_bias": 0.026545253892960252,
+            "log_loss": 0.6170621080131317,
+            "rows": 137,
+            "sharpness_std": 0.13474955942628497
           },
           "model_line_ats": {
-            "bets": 131,
-            "hit_rate": 0.42748091603053434,
-            "losses": 75,
+            "bets": 137,
+            "hit_rate": 0.4233576642335766,
+            "losses": 79,
             "pushes": 0,
-            "roi": -0.1839000693962526,
-            "units": -24.090909090909093,
-            "wins": 56
+            "roi": -0.19177173191771732,
+            "units": -26.272727272727273,
+            "wins": 58
           },
           "moneyline": {
-            "bets": 131,
-            "roi": -0.08613623827510412,
-            "units": -11.28384721403864
+            "bets": 137,
+            "roi": -0.08594862039902666,
+            "units": -11.774960994666653
           },
           "probability": {
-            "accuracy": 0.6259541984732825,
-            "actual_rate": 0.6259541984732825,
-            "auc": 0.6433549029367844,
-            "avg_probability": 0.6651592373802854,
-            "brier": 0.22116623797485901,
+            "accuracy": 0.6277372262773723,
+            "actual_rate": 0.6277372262773723,
+            "auc": 0.6488828089375285,
+            "avg_probability": 0.6624009694181374,
+            "brier": 0.21917101264738206,
             "calibration": [
               {
-                "actual_rate": 0.5405405405405406,
-                "avg_probability": 0.54197851400314,
-                "bias": 0.00143797346259944,
+                "actual_rate": 0.5365853658536586,
+                "avg_probability": 0.543018252635998,
+                "bias": 0.006432886782339442,
                 "bucket": "(0.5, 0.6]",
-                "rows": 37
+                "rows": 41
               },
               {
-                "actual_rate": 0.5652173913043478,
-                "avg_probability": 0.652039539553251,
-                "bias": 0.08682214824890322,
+                "actual_rate": 0.574468085106383,
+                "avg_probability": 0.6513651180940407,
+                "bias": 0.07689703298765771,
                 "bucket": "(0.6, 0.7]",
-                "rows": 46
+                "rows": 47
               },
               {
-                "actual_rate": 0.6944444444444444,
-                "avg_probability": 0.7474840663560424,
-                "bias": 0.053039621911597945,
+                "actual_rate": 0.7027027027027027,
+                "avg_probability": 0.7484220008474286,
+                "bias": 0.04571929814472586,
                 "bucket": "(0.7, 0.8]",
-                "rows": 36
+                "rows": 37
               },
               {
                 "actual_rate": 0.9090909090909091,
@@ -4471,18 +4642,18 @@
                 "rows": 1
               }
             ],
-            "ece_10": 0.05173313248816119,
-            "home_probability_bias": 0.03920503890700289,
-            "log_loss": 0.6283522070639967,
-            "rows": 131,
-            "sharpness_std": 0.10087551273887384
+            "ece_10": 0.046643161090631775,
+            "home_probability_bias": 0.034663743140765146,
+            "log_loss": 0.6243094603339,
+            "rows": 137,
+            "sharpness_std": 0.10124908799304236
           },
-          "rows": 131,
+          "rows": 137,
           "segment": "home_win_prob_side",
           "totals": {
             "book": {
-              "mae": 10.851145038167939,
-              "rows": 131
+              "mae": 10.967153284671532,
+              "rows": 137
             },
             "model": null
           },
@@ -4501,54 +4672,55 @@
             12,
             13,
             14,
-            15
+            15,
+            16
           ],
           "winner": {
-            "hit_rate": 0.6259541984732825,
-            "losses": 49,
-            "wins": 82
+            "hit_rate": 0.6277372262773723,
+            "losses": 51,
+            "wins": 86
           }
         },
         {
           "book_ats": {
-            "bets": 90,
-            "hit_rate": 0.5111111111111111,
-            "losses": 44,
+            "bets": 99,
+            "hit_rate": 0.5050505050505051,
+            "losses": 49,
             "no_bet": 0,
-            "pushes": 3,
-            "roi": -0.024242424242424225,
-            "units": -2.1818181818181803,
-            "wins": 46
+            "pushes": 4,
+            "roi": -0.035812672176308534,
+            "units": -3.5454545454545445,
+            "wins": 50
           },
           "book_margin": {
-            "avg_actual_margin": -4.075268817204301,
-            "avg_predicted_margin": -3.650537634408602,
-            "home_margin_bias": 0.42473118279569894,
-            "mae": 8.06989247311828,
-            "rmse": 10.485140535205561,
-            "rows": 93
+            "avg_actual_margin": -3.650485436893204,
+            "avg_predicted_margin": -3.5194174757281553,
+            "home_margin_bias": 0.13106796116504854,
+            "mae": 8.04368932038835,
+            "rmse": 10.639161037075034,
+            "rows": 103
           },
-          "close_game_winner_hit_rate": 0.52,
-          "close_games": 25,
+          "close_game_winner_hit_rate": 0.5185185185185185,
+          "close_games": 27,
           "margin": {
-            "avg_actual_margin": -4.075268817204301,
-            "avg_predicted_margin": -4.147055804047934,
-            "home_margin_bias": -0.07178698684363333,
-            "mae": 8.879903767976563,
-            "rmse": 11.420071494714799,
-            "rows": 93
+            "avg_actual_margin": -3.650485436893204,
+            "avg_predicted_margin": -4.083284048783483,
+            "home_margin_bias": -0.432798611890278,
+            "mae": 8.946135447985228,
+            "rmse": 11.648869145052908,
+            "rows": 103
           },
           "market_probability": {
-            "accuracy": 0.6881720430107527,
-            "actual_rate": 0.3548387096774194,
-            "auc": 0.675,
-            "avg_probability": 0.3928729014804175,
-            "brier": 0.21152819569582906,
+            "accuracy": 0.7087378640776699,
+            "actual_rate": 0.3592233009708738,
+            "auc": 0.7045454545454546,
+            "avg_probability": 0.39530657796371127,
+            "brier": 0.20575505488229265,
             "calibration": [
               {
                 "actual_rate": 0.0,
-                "avg_probability": 0.09071189114573064,
-                "bias": 0.09071189114573064,
+                "avg_probability": 0.09610983981693363,
+                "bias": 0.09610983981693363,
                 "bucket": "(-0.001, 0.1]",
                 "rows": 1
               },
@@ -4560,32 +4732,32 @@
                 "rows": 5
               },
               {
-                "actual_rate": 0.2222222222222222,
-                "avg_probability": 0.25778418437594364,
-                "bias": 0.03556196215372143,
+                "actual_rate": 0.2,
+                "avg_probability": 0.2563829809065673,
+                "bias": 0.05638298090656729,
                 "bucket": "(0.2, 0.3]",
-                "rows": 18
+                "rows": 20
               },
               {
-                "actual_rate": 0.3103448275862069,
-                "avg_probability": 0.35452445142471706,
-                "bias": 0.04417962383851015,
+                "actual_rate": 0.2727272727272727,
+                "avg_probability": 0.35704267999819517,
+                "bias": 0.08431540727092246,
                 "bucket": "(0.3, 0.4]",
-                "rows": 29
+                "rows": 33
               },
               {
-                "actual_rate": 0.3888888888888889,
-                "avg_probability": 0.43442299067438916,
-                "bias": 0.04553410178550027,
+                "actual_rate": 0.42105263157894735,
+                "avg_probability": 0.43582352500971683,
+                "bias": 0.014770893430769483,
                 "bucket": "(0.4, 0.5]",
-                "rows": 18
+                "rows": 19
               },
               {
-                "actual_rate": 0.6428571428571429,
-                "avg_probability": 0.5592390352526648,
-                "bias": -0.08361810760447808,
+                "actual_rate": 0.7058823529411765,
+                "avg_probability": 0.5619746733185846,
+                "bias": -0.14390767962259188,
                 "bucket": "(0.5, 0.6]",
-                "rows": 14
+                "rows": 17
               },
               {
                 "actual_rate": 0.42857142857142855,
@@ -4602,32 +4774,32 @@
                 "rows": 1
               }
             ],
-            "ece_10": 0.06930619317504128,
-            "home_probability_bias": 0.03803419180299811,
-            "log_loss": 0.6102298064087022,
-            "rows": 93,
-            "sharpness_std": 0.13279028676776744
+            "ece_10": 0.08909153157383526,
+            "home_probability_bias": 0.036083276992837476,
+            "log_loss": 0.5984334935554261,
+            "rows": 103,
+            "sharpness_std": 0.13186198418269596
           },
           "model_line_ats": {
-            "bets": 93,
-            "hit_rate": 0.4731182795698925,
-            "losses": 49,
+            "bets": 103,
+            "hit_rate": 0.4854368932038835,
+            "losses": 53,
             "pushes": 0,
-            "roi": -0.0967741935483871,
-            "units": -9.0,
-            "wins": 44
+            "roi": -0.07325684024713153,
+            "units": -7.545454545454547,
+            "wins": 50
           },
           "moneyline": {
-            "bets": 93,
-            "roi": 0.02265042956142022,
-            "units": 2.1064899492120803
+            "bets": 103,
+            "roi": 0.008149596172901726,
+            "units": 0.8394084058088778
           },
           "probability": {
-            "accuracy": 0.6451612903225806,
-            "actual_rate": 0.3548387096774194,
-            "auc": 0.6161616161616161,
-            "avg_probability": 0.3797380735404366,
-            "brier": 0.22113321025996863,
+            "accuracy": 0.6407766990291263,
+            "actual_rate": 0.3592233009708738,
+            "auc": 0.633087633087633,
+            "avg_probability": 0.3813749755807827,
+            "brier": 0.22040864618851896,
             "calibration": [
               {
                 "actual_rate": 0.35,
@@ -4637,32 +4809,32 @@
                 "rows": 20
               },
               {
-                "actual_rate": 0.25,
-                "avg_probability": 0.35151386028472437,
-                "bias": 0.10151386028472437,
+                "actual_rate": 0.23684210526315788,
+                "avg_probability": 0.3539305414123319,
+                "bias": 0.117088436149174,
                 "bucket": "(0.3, 0.4]",
-                "rows": 32
+                "rows": 38
               },
               {
-                "actual_rate": 0.43902439024390244,
-                "avg_probability": 0.4573064265235564,
-                "bias": 0.018282036279653968,
+                "actual_rate": 0.4666666666666667,
+                "avg_probability": 0.4558806241881865,
+                "bias": -0.010786042478480196,
                 "bucket": "(0.4, 0.5]",
-                "rows": 41
+                "rows": 45
               }
             ],
-            "ece_10": 0.06107928165476754,
-            "home_probability_bias": 0.02489936386301722,
-            "log_loss": 0.6331809311086093,
-            "rows": 93,
-            "sharpness_std": 0.08049194287288217
+            "ece_10": 0.06424367633511265,
+            "home_probability_bias": 0.02215167460990891,
+            "log_loss": 0.6316717386962895,
+            "rows": 103,
+            "sharpness_std": 0.07796110198024456
           },
-          "rows": 93,
+          "rows": 103,
           "segment": "away_win_prob_side",
           "totals": {
             "book": {
-              "mae": 9.811827956989248,
-              "rows": 93
+              "mae": 9.66504854368932,
+              "rows": 103
             },
             "model": null
           },
@@ -4681,12 +4853,13 @@
             12,
             13,
             14,
-            15
+            15,
+            16
           ],
           "winner": {
-            "hit_rate": 0.6451612903225806,
-            "losses": 33,
-            "wins": 60
+            "hit_rate": 0.6407766990291263,
+            "losses": 37,
+            "wins": 66
           }
         }
       ],
@@ -6972,65 +7145,65 @@
           "market_probability": {
             "accuracy": 0.6666666666666666,
             "actual_rate": 0.5333333333333333,
-            "auc": 0.8392857142857143,
-            "avg_probability": 0.5408382240046624,
-            "brier": 0.17797650551344218,
+            "auc": 0.875,
+            "avg_probability": 0.5415878566865172,
+            "brier": 0.17287090957763301,
             "calibration": [
               {
                 "actual_rate": 0.0,
-                "avg_probability": 0.09071189114573064,
-                "bias": 0.09071189114573064,
+                "avg_probability": 0.09610983981693363,
+                "bias": 0.09610983981693363,
                 "bucket": "(-0.001, 0.1]",
                 "rows": 1
               },
               {
                 "actual_rate": 0.0,
-                "avg_probability": 0.326822967630827,
-                "bias": 0.326822967630827,
+                "avg_probability": 0.35120338061265777,
+                "bias": 0.35120338061265777,
                 "bucket": "(0.3, 0.4]",
-                "rows": 1
-              },
-              {
-                "actual_rate": 0.5,
-                "avg_probability": 0.4195223199016826,
-                "bias": -0.0804776800983174,
-                "bucket": "(0.4, 0.5]",
-                "rows": 4
-              },
-              {
-                "actual_rate": 0.0,
-                "avg_probability": 0.5638464115772138,
-                "bias": 0.5638464115772138,
-                "bucket": "(0.5, 0.6]",
                 "rows": 2
               },
               {
-                "actual_rate": 0.75,
-                "avg_probability": 0.6446807149090055,
-                "bias": -0.10531928509099453,
-                "bucket": "(0.6, 0.7]",
-                "rows": 4
+                "actual_rate": 0.6666666666666666,
+                "avg_probability": 0.42731627333287325,
+                "bias": -0.23935039333379338,
+                "bucket": "(0.4, 0.5]",
+                "rows": 3
+              },
+              {
+                "actual_rate": 0.0,
+                "avg_probability": 0.5786137967531553,
+                "bias": 0.5786137967531553,
+                "bucket": "(0.5, 0.6]",
+                "rows": 3
               },
               {
                 "actual_rate": 1.0,
-                "avg_probability": 0.7464700805781752,
-                "bias": -0.2535299194218248,
+                "avg_probability": 0.6659904359574843,
+                "bias": -0.3340095640425157,
+                "bucket": "(0.6, 0.7]",
+                "rows": 3
+              },
+              {
+                "actual_rate": 1.0,
+                "avg_probability": 0.7501666314458204,
+                "bias": -0.2498333685541796,
                 "bucket": "(0.7, 0.8]",
                 "rows": 2
               },
               {
                 "actual_rate": 1.0,
-                "avg_probability": 0.8175933777398483,
-                "bias": -0.1824066222601517,
+                "avg_probability": 0.8092064682333304,
+                "bias": -0.19079353176666958,
                 "bucket": "(0.8, 0.9]",
                 "rows": 1
               }
             ],
-            "ece_10": 0.19852546691946893,
-            "home_probability_bias": 0.00750489067132909,
-            "log_loss": 0.5311487310802948,
+            "ece_10": 0.3296598754870448,
+            "home_probability_bias": 0.008254523353183885,
+            "log_loss": 0.5209223795852923,
             "rows": 15,
-            "sharpness_std": 0.18699138397095008
+            "sharpness_std": 0.18778030290148767
           },
           "model_line_ats": {
             "bets": 15,
@@ -7043,8 +7216,8 @@
           },
           "moneyline": {
             "bets": 15,
-            "roi": 0.16881341072030628,
-            "units": 2.5322011608045942
+            "roi": 0.1594471225538527,
+            "units": 2.391706838307791
           },
           "probability": {
             "accuracy": 0.7333333333333333,
@@ -7113,7 +7286,7 @@
           "segment": "week_14",
           "totals": {
             "book": {
-              "mae": 12.3,
+              "mae": 11.966666666666667,
               "rows": 15
             },
             "model": null
@@ -7299,23 +7472,189 @@
             "losses": 8,
             "wins": 8
           }
+        },
+        {
+          "book_ats": {
+            "bets": 14,
+            "hit_rate": 0.42857142857142855,
+            "losses": 8,
+            "no_bet": 0,
+            "pushes": 2,
+            "roi": -0.18181818181818182,
+            "units": -2.5454545454545454,
+            "wins": 6
+          },
+          "book_margin": {
+            "avg_actual_margin": 1.6875,
+            "avg_predicted_margin": 0.15625,
+            "home_margin_bias": -1.53125,
+            "mae": 7.65625,
+            "rmse": 11.250694423012296,
+            "rows": 16
+          },
+          "close_game_winner_hit_rate": 0.6666666666666666,
+          "close_games": 3,
+          "margin": {
+            "avg_actual_margin": 1.6875,
+            "avg_predicted_margin": -0.8452329666315365,
+            "home_margin_bias": -2.532732966631537,
+            "mae": 8.89826634348593,
+            "rmse": 12.442953521052114,
+            "rows": 16
+          },
+          "market_probability": {
+            "accuracy": 0.875,
+            "actual_rate": 0.5,
+            "auc": 0.875,
+            "avg_probability": 0.5041700091788823,
+            "brier": 0.16689345406978803,
+            "calibration": [
+              {
+                "actual_rate": 0.0,
+                "avg_probability": 0.24377214968218008,
+                "bias": 0.24377214968218008,
+                "bucket": "(0.2, 0.3]",
+                "rows": 2
+              },
+              {
+                "actual_rate": 0.0,
+                "avg_probability": 0.375299837155911,
+                "bias": 0.375299837155911,
+                "bucket": "(0.3, 0.4]",
+                "rows": 4
+              },
+              {
+                "actual_rate": 0.5,
+                "avg_probability": 0.44663307734119806,
+                "bias": -0.05336692265880194,
+                "bucket": "(0.4, 0.5]",
+                "rows": 2
+              },
+              {
+                "actual_rate": 1.0,
+                "avg_probability": 0.5713878042819027,
+                "bias": -0.4286121957180973,
+                "bucket": "(0.5, 0.6]",
+                "rows": 3
+              },
+              {
+                "actual_rate": 1.0,
+                "avg_probability": 0.6261655137535688,
+                "bias": -0.37383448624643123,
+                "bucket": "(0.6, 0.7]",
+                "rows": 2
+              },
+              {
+                "actual_rate": 0.6666666666666666,
+                "avg_probability": 0.7394053012796239,
+                "bias": 0.07273863461295726,
+                "bucket": "(0.7, 0.8]",
+                "rows": 3
+              }
+            ],
+            "ece_10": 0.2716999347994771,
+            "home_probability_bias": 0.004170009178882328,
+            "log_loss": 0.5213806074253401,
+            "rows": 16,
+            "sharpness_std": 0.16276738366222354
+          },
+          "model_line_ats": {
+            "bets": 16,
+            "hit_rate": 0.5,
+            "losses": 8,
+            "pushes": 0,
+            "roi": -0.04545454545454547,
+            "units": -0.7272727272727275,
+            "wins": 8
+          },
+          "moneyline": {
+            "bets": 16,
+            "roi": -0.10110631259590071,
+            "units": -1.6177010015344113
+          },
+          "probability": {
+            "accuracy": 0.625,
+            "actual_rate": 0.5,
+            "auc": 0.828125,
+            "avg_probability": 0.4736908974392162,
+            "brier": 0.19939709757657376,
+            "calibration": [
+              {
+                "actual_rate": 0.16666666666666666,
+                "avg_probability": 0.36681950742623864,
+                "bias": 0.200152840759572,
+                "bucket": "(0.3, 0.4]",
+                "rows": 6
+              },
+              {
+                "actual_rate": 0.75,
+                "avg_probability": 0.441266150250645,
+                "bias": -0.308733849749355,
+                "bucket": "(0.4, 0.5]",
+                "rows": 4
+              },
+              {
+                "actual_rate": 0.5,
+                "avg_probability": 0.552635834989935,
+                "bias": 0.05263583498993496,
+                "bucket": "(0.5, 0.6]",
+                "rows": 4
+              },
+              {
+                "actual_rate": 1.0,
+                "avg_probability": 0.620341730970373,
+                "bias": -0.37965826902962696,
+                "bucket": "(0.6, 0.7]",
+                "rows": 1
+              },
+              {
+                "actual_rate": 1.0,
+                "avg_probability": 0.782187642537334,
+                "bias": -0.21781235746266603,
+                "bucket": "(0.7, 0.8]",
+                "rows": 1
+              }
+            ],
+            "ece_10": 0.20274165062543034,
+            "home_probability_bias": -0.02630910256078378,
+            "log_loss": 0.5870387145611164,
+            "rows": 16,
+            "sharpness_std": 0.11938608384791019
+          },
+          "rows": 16,
+          "segment": "week_16",
+          "totals": {
+            "book": {
+              "mae": 10.5625,
+              "rows": 16
+            },
+            "model": null
+          },
+          "weeks": [
+            16
+          ],
+          "winner": {
+            "hit_rate": 0.625,
+            "losses": 6,
+            "wins": 10
+          }
         }
       ]
     },
     "staleness": {
       "feature_history_lag_days": {
         "away_max": 253.0,
-        "away_mean": 24.486607142857142,
+        "away_mean": 23.304166666666667,
         "home_max": 253.0,
-        "home_mean": 24.558035714285715
+        "home_mean": 23.354166666666668
       },
       "missing_book_spread": 0,
       "missing_market_probability": 0,
       "prediction_lead_time": {
-        "mean_hours": 5.330443253534775,
+        "mean_hours": 5.819089375387377,
         "min_hours": 0.056048291666666666,
         "post_kickoff_rows": 0,
-        "rows": 131
+        "rows": 147
       }
     }
   },
@@ -7326,10 +7665,10 @@
   },
   "model_version": "nfl-v2-live-20261020",
   "prediction_sources": {
-    "live_completed": 224,
-    "live_completed_stored": 131,
+    "live_completed": 240,
+    "live_completed_stored": 147,
     "reconstructed_rows": 1965,
-    "stored_rows": 147
+    "stored_rows": 163
   },
   "public_site": {
     "has_v2": true,
