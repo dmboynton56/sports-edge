@@ -15,15 +15,23 @@ DEFAULT_PUBLIC_DATA = ROOT / "web" / "public" / "data"
 
 
 def _walk_numbers(value: Any, path: str = "$") -> list[str]:
-    errors: list[str] = []
-    if isinstance(value, float) and not math.isfinite(value):
-        errors.append(path)
-    elif isinstance(value, dict):
-        for key, child in value.items():
-            errors.extend(_walk_numbers(child, f"{path}.{key}"))
+    if isinstance(value, dict):
+        children = value.items()
     elif isinstance(value, list):
-        for index, child in enumerate(value):
-            errors.extend(_walk_numbers(child, f"{path}[{index}]"))
+        children = enumerate(value)
+    else:
+        return [path] if isinstance(value, float) and not math.isfinite(value) else []
+
+    errors: list[str] = []
+    for key, child in children:
+        # Avoid constructing a path and an empty result list for every valid leaf.
+        if isinstance(child, float):
+            if math.isfinite(child):
+                continue
+        elif not isinstance(child, (dict, list)):
+            continue
+        child_path = f"{path}.{key}" if isinstance(value, dict) else f"{path}[{key}]"
+        errors.extend(_walk_numbers(child, child_path))
     return errors
 
 

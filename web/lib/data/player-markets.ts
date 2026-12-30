@@ -845,18 +845,6 @@ export async function getMlbHomeRunBoardData(): Promise<MlbHomeRunBoardData> {
   }
 }
 
-export async function getPgaNormalizedMarkets(): Promise<Prediction[]> {
-  try {
-    // SAFETY: The local artifact is produced by the PGA pipeline with an optional normalizedMarkets array.
-    const payload = JSON.parse(await fs.readFile(PGA_TOURNAMENT_PATH, "utf8")) as {
-      normalizedMarkets?: Prediction[];
-    };
-    return payload.normalizedMarkets ?? [];
-  } catch {
-    return [];
-  }
-}
-
 async function readPgaStaticPayload(fallbackGaps: string[] = []): Promise<PgaBoardData> {
   try {
     // SAFETY: The local artifact is produced by the PGA pipeline and matches the PgaBoardData serving contract.

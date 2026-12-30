@@ -85,7 +85,9 @@ jobs:
         with:
           python-version: "3.11"
           cache: "pip"
-          cache-dependency-path: data-core/requirements.txt
+          cache-dependency-path: |
+            data-core/requirements-core.txt
+            data-core/requirements.txt
 
       - name: Install dependencies
         run: pip install -r requirements.txt google-cloud-bigquery supabase
